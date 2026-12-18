@@ -1,0 +1,112 @@
+{
+ "changelog": [
+  {
+   "change": "Model v1 started with starting weights. Form, money and driver count most.",
+   "date": "2026-12-15"
+  },
+  {
+   "change": "Switched focus to Toto4 and Toto5: 1 horse in clear races, 2–3 in open ones, max €8 (Toto4) / €10 (Toto5). Treble dropped.",
+   "date": "2026-12-15"
+  },
+  {
+   "change": "Budget cut to €1 a day, hard limit: one game a day (Toto4 first, else Toto5), max 10 rows at 10 cents, single horses in most races and a second horse only in the most open ones.",
+   "date": "2026-12-16"
+  },
+  {
+   "change": "Jackpot Saturdays added: when a Toto75 has a jackpot on a Saturday, the day's €1 goes on a small Toto75 system instead of Toto4/Toto5.",
+   "date": "2026-12-16"
+  },
+  {
+   "change": "v2: Value check added – each pick's chance is compared with how much of the crowd backs it; only bank horses the crowd isn't overbacking. Tracker now shows return on money staked and pool payout vs a fixed-odds accumulator.",
+   "date": "2026-12-17"
+  },
+  {
+   "change": "Side test added: a notional €1 win bet each day on the best value horse, tracked against the pool system.",
+   "date": "2026-12-17"
+  },
+  {
+   "date": "2026-12-18",
+   "change": "Standalone version: picks now come from code reading the Veikkaus toto feed, run free on GitHub. Same weights and rules; tips, trainer and track conditions held neutral as the feed lacks them."
+  }
+ ],
+ "factor_guide": {
+  "breaks": "penalty for breaking stride (laukka) or disqualifications recently",
+  "conditions": "not in the Veikkaus feed – kept neutral (5) in the standalone version",
+  "distance": "record/form at this distance (1609/2100/2600/3100 m)",
+  "driver": "driver's win % this season; top national drivers score high",
+  "form": "last 5 starts: 1st=10,2nd=7,3rd=5,4th-5th=3,else 0; recent starts count more",
+  "freshness": "best 7-21 days since last run; long gap is a minus",
+  "market": "toto win odds / pool share: short price = market confidence",
+  "post": "auto start: lanes 1-3 best, 4-6 ok, 7+ or second row poor; volt/handicap: front distance best",
+  "shoes": "shoes removed today (especially all four) is a plus",
+  "tips": "not in the Veikkaus feed – kept neutral (5) in the standalone version",
+  "trainer": "not in the Veikkaus feed – kept neutral (5) in the standalone version",
+  "winrate": "wins / starts this year and last year"
+ },
+ "rules": {
+  "adjust_every_n_settled_days": 7,
+  "avoid_breakers": "skip a horse that broke stride (laukka/hylätty) in 2 of its last 4 starts",
+  "daily_budget": 1,
+  "focus": "Toto4 and Toto5 on weekdays; Toto75 instead on Saturdays with a jackpot; never more than €1 a day",
+  "max_weight_step": 0.02,
+  "min_prob": 0.3,
+  "notional_stake_acca": 1,
+  "notional_stake_single": 1,
+  "one_per_race": true,
+  "prefer_runners_max": 12,
+  "toto": {
+   "banker_prob": 0.45,
+   "default_row_price": 0.1,
+   "games": [
+    "Toto4",
+    "Toto5",
+    "Toto75"
+   ],
+   "games_per_day": 1,
+   "how": "HARD LIMIT: total cost of all games in a day <= €1 (daily_budget); never exceed it. Play ONE game per day: Toto4 if available, else Toto5 – EXCEPT on a Saturday with an announced Toto75 jackpot (Swedish or Finnish), when the day's ONE game is that Toto75 instead (if both have a jackpot, take the bigger pot; if racecard data can't be found, fall back to Toto4/Toto5). Use the minimum row price (usually €0.10, so max 10 rows; if min row price is higher, fewer rows; if even 1 row costs more than €1, skip that game). Per leg rank horses with the same weights. Start with one horse in every leg, then add a 2nd horse to the most open legs (lowest top chance) one at a time while total rows x row price <= €1; a 3rd horse only if it fits and the leg is very open. Typical Toto4: 1-2-2-2 (8 rows); Toto5: 1-1-2-2-2 (8) or 1-1-1-3-3 (9); Toto75: 1-1-1-1-2-2-2 (8) or 1-1-1-1-1-2-5 (10).",
+   "jackpot_saturday": {
+    "game": "Toto75",
+    "when": "Saturday with an announced Toto75 jackpot (Swedish or Finnish)"
+   },
+   "max_cost": {
+    "Toto4": 1,
+    "Toto5": 1,
+    "Toto75": 1
+   },
+   "max_horses_per_leg": 5,
+   "prefer_game": "Toto4",
+   "two_horse_prob": 0.3,
+   "payout_base_stake": {
+    "Toto4": 1.0,
+    "Toto5": 1.0,
+    "Toto75": 1.0
+   }
+  },
+  "tracking": {
+   "fixed_odds_compare": "Each settled game: accaPer1 = product of the race winners' win odds (toto win odds if bookmaker prices not found) = what €1 on a fixed-odds accumulator of the same winners would return; poolPer1 = 7/5/4-right payout scaled to a €1 row. Shows which way of betting paid more.",
+   "roi": "Report total returned vs total staked across settled games (ROI %).",
+   "value_single": "Side test, theory only and outside the €1 budget: each day pick ONE best value horse from the day's game races (highest edge among horses with prob >= 0.2 and edge >= rules.value.min_edge; if none, the highest edge with prob >= 0.2). Notional €1 win bet at its final toto win odds (or a bookmaker price if found). ret = odds if it wins, else 0. Compare running return with the pool system."
+  },
+  "value": {
+   "how": "For each runner, crowd = share of the pool backing it (Veikkaus play % / V75 %), or if not found, implied from toto win odds: (1/odds) normalised to sum 1 in the race (crowdEst true). edge = prob / crowd. Value horse: edge >= min_edge. Overbacked: edge < overbacked_edge. Banker (single horse) only if its prob >= rules.toto.banker_prob AND edge >= 1.0. If the race favourite is overbacked, don't bank it: spread that race (2+ horses) and prefer adding a value horse as the extra pick. When choosing between two horses with similar prob, take the higher edge.",
+   "min_edge": 1.2,
+   "overbacked_edge": 0.8
+  },
+  "softmax_k": 0.9
+ },
+ "version": 2,
+ "weights": {
+  "breaks": 0.08,
+  "conditions": 0.02,
+  "distance": 0.05,
+  "driver": 0.12,
+  "form": 0.2,
+  "freshness": 0.03,
+  "market": 0.14,
+  "post": 0.1,
+  "shoes": 0.05,
+  "tips": 0.05,
+  "trainer": 0.06,
+  "winrate": 0.1
+ }
+}

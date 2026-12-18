@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-15",
+ "midday": "No changes – no non-runners or driver changes found online (Teivo site shows only an 18:00 start); legs R4–R8 still unconfirmed.",
+ "note": "Toto5 confirmed (racecard file T5). Legs taken as R4–R8 (19:10–20:30): Teivo Toto5 starts from race 4 at 19:10 all 2026 – verify at midday. No Toto4 today. Runner data from Teivo käsiohjelma PDF (text partly scrambled); no toto odds found. Skipped Dubai Kronos and Gambler Hoss (2 DQs in last 4). Min row price €0.10 from programme.",
+ "review": "Right in 4 of 5 races, including the banker Calvin; race 4 went to #12 Gulangyu Island, a horse we left out.",
+ "toto": [
+  {
+   "cost": 3.6,
+   "game": "Toto5",
+   "legs": [
+    {
+     "picks": [
+      {
+       "driver": "Ari Moilanen",
+       "factors": {
+        "breaks": 7,
+        "conditions": 5,
+        "distance": 6,
+        "driver": 6,
+        "form": 4,
+        "freshness": 7,
+        "market": 6,
+        "post": 10,
+        "shoes": 5,
+        "tips": 6,
+        "trainer": 5,
+        "winrate": 5
+       },
+       "horse": "Lady Godiva",
+       "no": 1,
+       "prob": 0.28,
+       "why": "Best post, 2 wins this year, weak recent form"
+      },
+      {
+       "driver": "Esa Holopainen",
+       "factors": {
+        "breaks": 7,
+        "conditions": 5,
+        "distance": 6,
+        "driver": 5,
+        "form": 4,
+        "freshness": 7,
+        "market": 5,
+        "post": 9,
+        "shoes": 5,
+        "tips": 3,
+        "trainer": 6,
+        "winrate": 5
+       },
+       "horse": "Global Ginger",
+       "no": 3,
+       "prob": 0.2,
+       "why": "Two wins this year, good post, one DQ"
+      },
+      {
+       "driver": "Jukka Torvinen",
+       "factors": {
+        "breaks": 10,
+        "conditions": 5,
+        "distance": 6,
+        "driver": 5,
+        "form": 5,
+        "freshness": 7,
+        "market": 4,
+        "post": 6,
+        "shoes": 5,
+        "tips": 3,
+        "trainer": 5,
+        "winrate": 2
+       },
+       "horse": "Stonecapes Xander",
+       "no": 6,
+       "prob": 0.15,
+       "why": "Steady placings, no breaks, never wins"
+      }
+     ],
+     "race": 4,
+     "time": "19:10",
+     "winner": "Gulangyu Island",
+     "winnerNo": 12
+    },
+    {
+     "picks": [
+      {
+       "driver": "Jarmo Saarela",
+       "factors": {
+        "breaks": 8,
+        "conditions": 6,
+        "distance": 7,
+        "driver": 6,
+        "form": 8,
+        "freshness": 7,
+        "market": 8,
+        "post": 6,
+        "shoes": 5,
+        "tips": 4,
+        "trainer": 6,
+        "winrate": 7
+       },
+       "horse": "Calvin",
+       "no": 5,
+       "prob": 0.45,
+       "why": "Won 2 of last 3, clear class in field"
+      }
+     ],
+     "race": 5,
+     "time": "19:30",
+     "winner": "Calvin",
+     "winnerNo": 5
+    },
+    {
+     "picks": [
+      {
+       "driver": "Olli Koivunen",
+       "factors": {
+        "breaks": 6,
+        "conditions": 5,
+        "distance": 6,
+        "driver": 8,
+        "form": 5,
+        "freshness": 7,
+        "market": 7,
+        "post": 2,
+        "shoes": 5,
+        "tips": 5,
+        "trainer": 8,
+        "winrate": 7
+       },
+       "horse": "Prasutagus Secret",
+       "no": 10,
+       "prob": 0.26,
+       "why": "3-6-2 this year, top driver, wide post"
+      },
+      {
+       "driver": "Tuukka Varis",
+       "factors": {
+        "breaks": 10,
+        "conditions": 5,
+        "distance": 6,
+        "driver": 5,
+        "form": 5,
+        "freshness": 5,
+        "market": 5,
+        "post": 6,
+        "shoes": 5,
+        "tips": 3,
+        "trainer": 5,
+        "winrate": 7
+       },
+       "horse": "Nothing But Beat",
+       "no": 4,
+       "prob": 0.2,
+       "why": "Three wins this year, no recent breaks"
+      },
+      {
+       "driver": "Tommi Kylliäinen",
+       "factors": {
+        "breaks": 6,
+        "conditions": 5,
+        "distance": 6,
+        "driver": 5,
+        "form": 5,
+        "freshness": 3,
+        "market": 5,
+        "post": 5,
+        "shoes": 5,
+        "tips": 3,
+        "trainer": 5,
+        "winrate": 5
+       },
+       "horse": "Epsom Kronos",
+       "no": 6,
+       "prob": 0.14,
+       "why": "Swedish winner, 2nd on Finnish debut"
+      }
+     ],
+     "race": 6,
+     "time": "19:50",
+     "winner": "Epsom Kronos",
+     "winnerNo": 6
+    },
+    {
+     "picks": [
+      {
+       "driver": "Olli Koivunen",
+       "factors": {
+        "breaks": 10,
+        "conditions": 5,
+        "distance": 7,
+        "driver": 8,
+        "form": 7,
+        "freshness": 6,
+        "market": 7,
+        "post": 3,
+        "shoes": 5,
+        "tips": 6,
+        "trainer": 8,
+        "winrate": 9
+       },
+       "horse": "Royal Luca",
+       "no": 7,
+       "prob": 0.33,
+       "why": "8 wins this year, steady form, outside post"
+      },
+      {
+       "driver": "Hannu Torvinen",
+       "factors": {
+        "breaks": 10,
+        "conditions": 5,
+        "distance": 7,
+        "driver": 6,
+        "form": 6,
+        "freshness": 7,
+        "market": 7,
+        "post": 10,
+        "shoes": 5,
+        "tips": 6,
+        "trainer": 6,
+        "winrate": 8
+       },
+       "horse": "Time For Me To Fly",
+       "no": 1,
+       "prob": 0.3,
+       "why": "4 wins in 12, post one"
+      }
+     ],
+     "race": 7,
+     "time": "20:10",
+     "winner": "Time For Me To Fly",
+     "winnerNo": 1
+    },
+    {
+     "picks": [
+      {
+       "driver": "Hannu Torvinen",
+       "factors": {
+        "breaks": 7,
+        "conditions": 5,
+        "distance": 6,
+        "driver": 6,
+        "form": 7,
+        "freshness": 7,
+        "market": 6,
+        "post": 8,
+        "shoes": 5,
+        "tips": 5,
+        "trainer": 6,
+        "winrate": 7
+       },
+       "horse": "Caruso",
+       "no": 2,
+       "prob": 0.32,
+       "why": "Won 2 of last 3, 2-3-0 in 8"
+      },
+      {
+       "driver": "Mika Forss",
+       "factors": {
+        "breaks": 7,
+        "conditions": 5,
+        "distance": 6,
+        "driver": 7,
+        "form": 7,
+        "freshness": 8,
+        "market": 7,
+        "post": 7,
+        "shoes": 5,
+        "tips": 3,
+        "trainer": 6,
+        "winrate": 6
+       },
+       "horse": "Pop Up Shade",
+       "no": 4,
+       "prob": 0.28,
+       "why": "Placed last 3, often favourite"
+      }
+     ],
+     "race": 8,
+     "time": "20:30",
+     "winner": "Caruso",
+     "winnerNo": 2
+    }
+   ],
+   "legsCorrect": 4,
+   "payout": 9.66,
+   "priceEst": false,
+   "ret": 0,
+   "rows": 36,
+   "stakePerRow": 0.1,
+   "status": "lost",
+   "track": "Teivo"
+  }
+ ],
+ "valueSingle": null,
+ "messages": {}
+}
