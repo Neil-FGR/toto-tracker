@@ -10,7 +10,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634186,
-   "firstRaceStartTime": 1797592860000,
+   "firstRaceStartTime": 1797594180000,
    "mergedPools": [
     {
      "poolId": 228788013,
@@ -33,11 +33,11 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 737983,
+   "netSales": 1829100,
    "operatorMaintenance": false,
    "poolId": 228788013,
    "poolName": "Voittaja",
-   "poolStatus": "CONNECTED",
+   "poolStatus": "FINAL",
    "poolType": "VOI",
    "races": [
     {
@@ -62,7 +62,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634193,
-   "firstRaceStartTime": 1797594300000,
+   "firstRaceStartTime": 1797594360000,
    "mergedPools": [
     {
      "poolId": 228788258,
@@ -85,7 +85,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 483217,
+   "netSales": 1267855,
    "operatorMaintenance": false,
    "poolId": 228788258,
    "poolName": "Voittaja",
@@ -137,7 +137,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 206985,
+   "netSales": 279603,
    "operatorMaintenance": false,
    "poolId": 228787922,
    "poolName": "Voittaja",
@@ -189,7 +189,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 215568,
+   "netSales": 265860,
    "operatorMaintenance": false,
    "poolId": 228788153,
    "poolName": "Voittaja",
@@ -241,7 +241,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 168775,
+   "netSales": 210115,
    "operatorMaintenance": false,
    "poolId": 228788678,
    "poolName": "Voittaja",
@@ -293,7 +293,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 298042,
+   "netSales": 348119,
    "operatorMaintenance": false,
    "poolId": 228788818,
    "poolName": "Voittaja",
@@ -345,7 +345,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 209384,
+   "netSales": 260847,
    "operatorMaintenance": false,
    "poolId": 228788846,
    "poolName": "Voittaja",
@@ -397,7 +397,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 62608,
+   "netSales": 69101,
    "operatorMaintenance": false,
    "poolId": 228788888,
    "poolName": "Voittaja",
@@ -426,7 +426,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634186,
-   "firstRaceStartTime": 1797592860000,
+   "firstRaceStartTime": 1797594180000,
    "mergedPools": [
     {
      "poolId": 228788013,
@@ -449,11 +449,11 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 737983,
+   "netSales": 1829100,
    "operatorMaintenance": false,
    "poolId": 228787859,
    "poolName": "Sija",
-   "poolStatus": "CONNECTED",
+   "poolStatus": "FINAL",
    "poolType": "SIJ",
    "races": [
     {
@@ -478,7 +478,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634193,
-   "firstRaceStartTime": 1797594300000,
+   "firstRaceStartTime": 1797594360000,
    "mergedPools": [
     {
      "poolId": 228788258,
@@ -501,7 +501,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 483217,
+   "netSales": 1267855,
    "operatorMaintenance": false,
    "poolId": 228787754,
    "poolName": "Sija",
@@ -553,7 +553,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 206985,
+   "netSales": 279603,
    "operatorMaintenance": false,
    "poolId": 228788118,
    "poolName": "Sija",
@@ -605,7 +605,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 215568,
+   "netSales": 265860,
    "operatorMaintenance": false,
    "poolId": 228788643,
    "poolName": "Sija",
@@ -657,7 +657,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 168775,
+   "netSales": 210115,
    "operatorMaintenance": false,
    "poolId": 228788188,
    "poolName": "Sija",
@@ -709,7 +709,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 298042,
+   "netSales": 348119,
    "operatorMaintenance": false,
    "poolId": 228788608,
    "poolName": "Sija",
@@ -761,7 +761,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 209384,
+   "netSales": 260847,
    "operatorMaintenance": false,
    "poolId": 228788748,
    "poolName": "Sija",
@@ -813,7 +813,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 62608,
+   "netSales": 69101,
    "operatorMaintenance": false,
    "poolId": 228788769,
    "poolName": "Sija",
@@ -842,7 +842,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634186,
-   "firstRaceStartTime": 1797592860000,
+   "firstRaceStartTime": 1797594180000,
    "mergedPools": [
     {
      "poolId": 228788013,
@@ -865,11 +865,11 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 737983,
+   "netSales": 1829100,
    "operatorMaintenance": false,
    "poolId": 228787852,
    "poolName": "Kaksari",
-   "poolStatus": "CONNECTED",
+   "poolStatus": "FINAL",
    "poolType": "KAK",
    "races": [
     {
@@ -894,7 +894,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634193,
-   "firstRaceStartTime": 1797594300000,
+   "firstRaceStartTime": 1797594360000,
    "mergedPools": [
     {
      "poolId": 228788258,
@@ -917,7 +917,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 483217,
+   "netSales": 1267855,
    "operatorMaintenance": false,
    "poolId": 228787887,
    "poolName": "Kaksari",
@@ -969,7 +969,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 206985,
+   "netSales": 279603,
    "operatorMaintenance": false,
    "poolId": 228788293,
    "poolName": "Kaksari",
@@ -1021,7 +1021,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 215568,
+   "netSales": 265860,
    "operatorMaintenance": false,
    "poolId": 228788328,
    "poolName": "Kaksari",
@@ -1073,7 +1073,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 168775,
+   "netSales": 210115,
    "operatorMaintenance": false,
    "poolId": 228788783,
    "poolName": "Kaksari",
@@ -1125,7 +1125,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 298042,
+   "netSales": 348119,
    "operatorMaintenance": false,
    "poolId": 228788426,
    "poolName": "Kaksari",
@@ -1177,7 +1177,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 209384,
+   "netSales": 260847,
    "operatorMaintenance": false,
    "poolId": 228788853,
    "poolName": "Kaksari",
@@ -1229,7 +1229,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 62608,
+   "netSales": 69101,
    "operatorMaintenance": false,
    "poolId": 228789119,
    "poolName": "Kaksari",
@@ -1258,7 +1258,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634186,
-   "firstRaceStartTime": 1797592860000,
+   "firstRaceStartTime": 1797594180000,
    "mergedPools": [
     {
      "poolId": 228788013,
@@ -1281,11 +1281,11 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 737983,
+   "netSales": 1829100,
    "operatorMaintenance": false,
    "poolId": 228788006,
    "poolName": "Troikka",
-   "poolStatus": "CONNECTED",
+   "poolStatus": "FINAL",
    "poolType": "TRO",
    "races": [
     {
@@ -1310,7 +1310,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634193,
-   "firstRaceStartTime": 1797594300000,
+   "firstRaceStartTime": 1797594360000,
    "mergedPools": [
     {
      "poolId": 228788258,
@@ -1333,7 +1333,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 483217,
+   "netSales": 1267855,
    "operatorMaintenance": false,
    "poolId": 228787880,
    "poolName": "Troikka",
@@ -1385,7 +1385,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 206985,
+   "netSales": 279603,
    "operatorMaintenance": false,
    "poolId": 228788300,
    "poolName": "Troikka",
@@ -1437,7 +1437,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 215568,
+   "netSales": 265860,
    "operatorMaintenance": false,
    "poolId": 228788160,
    "poolName": "Troikka",
@@ -1489,7 +1489,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 168775,
+   "netSales": 210115,
    "operatorMaintenance": false,
    "poolId": 228788573,
    "poolName": "Troikka",
@@ -1541,7 +1541,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 298042,
+   "netSales": 348119,
    "operatorMaintenance": false,
    "poolId": 228788930,
    "poolName": "Troikka",
@@ -1593,7 +1593,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 209384,
+   "netSales": 260847,
    "operatorMaintenance": false,
    "poolId": 228789070,
    "poolName": "Troikka",
@@ -1645,7 +1645,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 62608,
+   "netSales": 69101,
    "operatorMaintenance": false,
    "poolId": 228788489,
    "poolName": "Troikka",
@@ -1674,8 +1674,8 @@
    "cardId": 443818880,
    "firstRaceId": 3477634221,
    "firstRaceStartTime": 1797599400000,
-   "netPool": 2207773,
-   "netSales": 2943697,
+   "netPool": 2686804,
+   "netSales": 3582405,
    "operatorMaintenance": false,
    "poolId": 228788622,
    "poolName": "Päivän Duo",
@@ -1708,7 +1708,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634186,
-   "firstRaceStartTime": 1797592860000,
+   "firstRaceStartTime": 1797594180000,
    "mergedPools": [
     {
      "poolId": 228788013,
@@ -1731,11 +1731,11 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 737983,
+   "netSales": 1829100,
    "operatorMaintenance": false,
    "poolId": 228788244,
    "poolName": "Eksakta",
-   "poolStatus": "CONNECTED",
+   "poolStatus": "FINAL",
    "poolType": "EKS",
    "races": [
     {
@@ -1760,7 +1760,7 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634193,
-   "firstRaceStartTime": 1797594300000,
+   "firstRaceStartTime": 1797594360000,
    "mergedPools": [
     {
      "poolId": 228788258,
@@ -1783,7 +1783,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 483217,
+   "netSales": 1267855,
    "operatorMaintenance": false,
    "poolId": 228787747,
    "poolName": "Eksakta",
@@ -1835,7 +1835,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 206985,
+   "netSales": 279603,
    "operatorMaintenance": false,
    "poolId": 228787782,
    "poolName": "Eksakta",
@@ -1887,7 +1887,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 215568,
+   "netSales": 265860,
    "operatorMaintenance": false,
    "poolId": 228788517,
    "poolName": "Eksakta",
@@ -1939,7 +1939,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 168775,
+   "netSales": 210115,
    "operatorMaintenance": false,
    "poolId": 228788398,
    "poolName": "Eksakta",
@@ -1991,7 +1991,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 298042,
+   "netSales": 348119,
    "operatorMaintenance": false,
    "poolId": 228788615,
    "poolName": "Eksakta",
@@ -2043,7 +2043,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 209384,
+   "netSales": 260847,
    "operatorMaintenance": false,
    "poolId": 228788454,
    "poolName": "Eksakta",
@@ -2095,7 +2095,7 @@
      "poolName": "Eksakta"
     }
    ],
-   "netSales": 62608,
+   "netSales": 69101,
    "operatorMaintenance": false,
    "poolId": 228788993,
    "poolName": "Eksakta",
@@ -2127,8 +2127,8 @@
    "firstRaceId": 3477634207,
    "firstRaceStartTime": 1797596940000,
    "hasCombinations": false,
-   "netPool": 1916716,
-   "netSales": 2555619,
+   "netPool": 2568889,
+   "netSales": 3425182,
    "operatorMaintenance": false,
    "poolId": 228788538,
    "poolName": "Toto4",
@@ -2177,10 +2177,10 @@
    ],
    "cardId": 443818880,
    "firstRaceId": 3477634193,
-   "firstRaceStartTime": 1797594300000,
+   "firstRaceStartTime": 1797594360000,
    "hasCombinations": false,
-   "netPool": 4723068,
-   "netSales": 7266243,
+   "netPool": 10160504,
+   "netSales": 15631558,
    "operatorMaintenance": false,
    "poolId": 228788041,
    "poolName": "Toto65",

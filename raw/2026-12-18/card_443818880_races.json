@@ -9,10 +9,11 @@
    "number": 1,
    "raceId": 3477634186,
    "raceRider": "AMATEURS",
-   "raceStatus": "OPEN",
+   "raceStatus": "OFFICIAL",
    "seriesSpecification": "Lämminveriset tasoitusajo 2140 m Stolopp enint. 3 010 e.",
    "startTime": 1797592800000,
    "startType": "VOLT_START",
+   "toteResultString": "2-6-3",
    "trackProfile": "U"
   },
   {

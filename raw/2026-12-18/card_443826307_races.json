@@ -27,10 +27,11 @@
    "number": 2,
    "raceId": 3477664937,
    "raceRider": "AMATEURS",
-   "raceStatus": "OPEN",
+   "raceStatus": "OFFICIAL",
    "seriesSpecification": "3800 m. Prix Andre Adele",
    "startTime": 1797592800000,
    "startType": "HURDLES",
+   "toteResultString": "2-6-3",
    "trackProfile": "U"
   },
   {

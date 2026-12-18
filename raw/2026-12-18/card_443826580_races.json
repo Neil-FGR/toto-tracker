@@ -27,10 +27,11 @@
    "number": 2,
    "raceId": 3477665336,
    "raceRider": "AMATEURS",
-   "raceStatus": "CLOSED",
+   "raceStatus": "OFFICIAL",
    "seriesSpecification": "Monte/tasoitusajo lämminverisille 2875 m. Prix Baptiste Ferchaud",
    "startTime": 1797591840000,
    "startType": "VOLT_START",
+   "toteResultString": "13-2-7-3-9",
    "trackProfile": "U"
   },
   {
@@ -43,7 +44,7 @@
    "number": 3,
    "raceId": 3477665343,
    "raceRider": "AMATEURS",
-   "raceStatus": "OPEN",
+   "raceStatus": "CLOSED",
    "seriesSpecification": "Tasoitusajo lämminverisille 2875 m. Prix Des Guirlandes",
    "startTime": 1797593760000,
    "startType": "VOLT_START",

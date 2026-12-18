@@ -14,7 +14,7 @@
    "lunchRaces": false,
    "mainPerformance": true,
    "meetDate": "2026-12-18",
-   "minutesToPost": 295,
+   "minutesToPost": 265,
    "pools": [
     "VOI",
     "SIJ",
@@ -57,7 +57,7 @@
    "lunchRaces": false,
    "mainPerformance": false,
    "meetDate": "2026-12-18",
-   "minutesToPost": 231,
+   "minutesToPost": 201,
    "pools": [
     "VOI",
     "SIJ",
@@ -84,7 +84,7 @@
    "cancelled": false,
    "cardId": 443826580,
    "country": "FR",
-   "currentRaceNumber": 2,
+   "currentRaceNumber": 3,
    "currentRaceStartTime": 1797589920000,
    "firstRaceStart": 1797589920000,
    "fullHitPotPools": [],
@@ -116,7 +116,7 @@
    "cancelled": false,
    "cardId": 443826307,
    "country": "FR",
-   "currentRaceNumber": 2,
+   "currentRaceNumber": 3,
    "currentRaceStartTime": 1797590880000,
    "firstRaceStart": 1797590880000,
    "fullHitPotPools": [],
@@ -125,7 +125,7 @@
    "lunchRaces": false,
    "mainPerformance": false,
    "meetDate": "2026-12-18",
-   "minutesToPost": 9,
+   "minutesToPost": 10,
    "pools": [
     "VOI",
     "SIJ",
@@ -159,7 +159,7 @@
    "lunchRaces": false,
    "mainPerformance": false,
    "meetDate": "2026-12-18",
-   "minutesToPost": 213,
+   "minutesToPost": 183,
    "pools": [
     "VOI",
     "SIJ",
@@ -201,7 +201,7 @@
    "lunchRaces": false,
    "mainPerformance": false,
    "meetDate": "2026-12-18",
-   "minutesToPost": 368,
+   "minutesToPost": 338,
    "pools": [
     "VOI",
     "SIJ",
@@ -228,7 +228,7 @@
    "cancelled": false,
    "cardId": 443818880,
    "country": "SE",
-   "currentRaceNumber": 1,
+   "currentRaceNumber": 2,
    "currentRaceStartTime": 1797592800000,
    "firstRaceStart": 1797592800000,
    "fullHitPotPools": [],
@@ -237,7 +237,7 @@
    "lunchRaces": false,
    "mainPerformance": false,
    "meetDate": "2026-12-18",
-   "minutesToPost": 8,
+   "minutesToPost": 3,
    "pools": [
     "VOI",
     "SIJ",
@@ -273,7 +273,7 @@
    "lunchRaces": false,
    "mainPerformance": false,
    "meetDate": "2026-12-18",
-   "minutesToPost": 378,
+   "minutesToPost": 348,
    "pools": [
     "VOI",
     "SIJ",
@@ -308,7 +308,7 @@
    "lunchRaces": false,
    "mainPerformance": false,
    "meetDate": "2026-12-18",
-   "minutesToPost": 213,
+   "minutesToPost": 183,
    "pools": [
     "VOI",
     "SIJ",
@@ -343,7 +343,7 @@
    "lunchRaces": false,
    "mainPerformance": false,
    "meetDate": "2026-12-18",
-   "minutesToPost": 368,
+   "minutesToPost": 338,
    "pools": [
     "VOI",
     "SIJ",
