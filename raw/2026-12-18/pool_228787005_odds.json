@@ -1,10 +1,10 @@
 {
  "poolId": 228787005,
  "poolType": "VOI",
- "netSales": 12724,
- "netPool": 11069,
- "updatedString": "2026-12-18T13:35:51",
- "updated": 1797593751405,
+ "netSales": 124804,
+ "netPool": 108578,
+ "updatedString": "2026-12-18T19:10:46",
+ "updated": 1797613846636,
  "odds": [
   {
    "runnerNumber": 1,
@@ -14,69 +14,69 @@
   },
   {
    "runnerNumber": 2,
-   "probable": 1221,
-   "amount": 906,
-   "t5percent": 1048
+   "probable": 914,
+   "amount": 11878,
+   "t5percent": 1011
   },
   {
    "runnerNumber": 3,
-   "probable": 1567,
-   "amount": 706,
-   "t5percent": 135
+   "probable": 3495,
+   "amount": 3106,
+   "t5percent": 133
   },
   {
    "runnerNumber": 4,
-   "probable": 2767,
-   "amount": 400,
-   "t5percent": 218
+   "probable": 3621,
+   "amount": 2998,
+   "t5percent": 249
   },
   {
    "runnerNumber": 5,
-   "probable": 298,
-   "amount": 3706,
-   "t5percent": 2703
+   "probable": 213,
+   "amount": 50892,
+   "t5percent": 3026
   },
   {
    "runnerNumber": 6,
-   "probable": 1844,
-   "amount": 600,
-   "t5percent": 205
+   "probable": 4176,
+   "amount": 2600,
+   "t5percent": 226
   },
   {
    "runnerNumber": 7,
-   "probable": 2767,
-   "amount": 400,
-   "t5percent": 231
+   "probable": 5714,
+   "amount": 1900,
+   "t5percent": 185
   },
   {
    "runnerNumber": 8,
-   "probable": 553,
-   "amount": 2000,
-   "t5percent": 1497
+   "probable": 614,
+   "amount": 17666,
+   "t5percent": 1481
   },
   {
    "runnerNumber": 9,
-   "probable": 612,
-   "amount": 1806,
-   "t5percent": 2585
+   "probable": 563,
+   "amount": 19264,
+   "t5percent": 2312
   },
   {
    "runnerNumber": 10,
-   "probable": 5534,
-   "amount": 200,
-   "t5percent": 56
+   "probable": 4935,
+   "amount": 2200,
+   "t5percent": 67
   },
   {
    "runnerNumber": 11,
-   "probable": 2767,
-   "amount": 400,
-   "t5percent": 204
+   "probable": 4720,
+   "amount": 2300,
+   "t5percent": 192
   },
   {
    "runnerNumber": 12,
-   "probable": 691,
-   "amount": 1600,
-   "t5percent": 1119
+   "probable": 1085,
+   "amount": 10000,
+   "t5percent": 1117
   }
  ]
 }

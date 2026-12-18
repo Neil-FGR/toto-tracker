@@ -3,7 +3,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1519
+     "percentage": 1846
     }
    },
    "birthDate": "2021-01-01",
@@ -256,7 +256,7 @@
    "runnerId": 1062317769,
    "scratched": false,
    "sire": "Jontte Boy",
-   "specialCart": "UNKNOWN",
+   "specialCart": "YES",
    "startNumber": 1,
    "startTrack": 1,
    "stats": {
@@ -310,7 +310,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 839
+     "percentage": 1024
     }
    },
    "birthDate": "2022-01-01",
@@ -617,7 +617,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 751
+     "percentage": 658
     }
    },
    "birthDate": "2018-01-01",
@@ -924,7 +924,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 482
+     "percentage": 431
     }
    },
    "birthDate": "2019-01-01",
@@ -1231,7 +1231,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 857
+     "percentage": 767
     }
    },
    "birthDate": "2021-01-01",
@@ -1537,7 +1537,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 930
+     "percentage": 808
     }
    },
    "birthDate": "2019-01-01",
@@ -1843,7 +1843,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 3928
+     "percentage": 3746
     }
    },
    "birthDate": "2022-01-01",
@@ -2149,7 +2149,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 696
+     "percentage": 724
     }
    },
    "birthDate": "2018-01-01",
