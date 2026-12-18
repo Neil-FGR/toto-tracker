@@ -33,8 +33,15 @@ def morning(src, d: Date, model):
         print(f"[morning] {ds} already has a game; not rebuilding")
         return "\n\n".join(msgs) or None
 
+    toto_rules = model["rules"]["toto"]
+    home = toto_rules.get("home_countries", ["FI"])
+    backup = toto_rules.get("backup_countries", ["SE", "NO"])
     games = []
     for c in api.cards(src, ds):
+        if c["raceType"] != "TROT" or c["country"] not in home + backup:
+            continue  # trotting only, Nordic tracks only
+        if c["totoPools"] and not set(c["totoPools"]) & {"T4", "T5", "T75"}:
+            continue
         rl = api.races(src, c["id"])
         for p in api.pools(src, c["id"], rl):
             if p["kind"] in ("T4", "T5", "T75") and len(p["legs"]) >= (7 if p["kind"] == "T75" else int(p["kind"][1])):
@@ -51,8 +58,9 @@ def morning(src, d: Date, model):
     if saturday and t75:
         choice = max(t75, key=lambda g: g["pool"]["jackpot"])
     else:
-        for kind in ("T4", "T5"):
-            opts = sorted([g for g in games if g["pool"]["kind"] == kind and g["card"]["country"] == "FI"],
+        # Finnish Toto4, then Finnish Toto5, then a Swedish/Norwegian Toto4
+        for kind, countries in (("T4", home), ("T5", home), ("T4", backup)):
+            opts = sorted([g for g in games if g["pool"]["kind"] == kind and g["card"]["country"] in countries],
                           key=lambda g: g["first"])
             if opts:
                 choice = opts[0]
@@ -60,7 +68,7 @@ def morning(src, d: Date, model):
 
     day = {"date": ds, "toto": [], "valueSingle": None, "midday": "", "review": "", "note": "", "messages": {}}
     if not choice:
-        day["note"] = "No Toto4/Toto5 (or jackpot Toto75) found in the Veikkaus feed today."
+        day["note"] = "No Finnish Toto4/Toto5, Swedish/Norwegian trotting Toto4 or jackpot Toto75 in the Veikkaus feed today."
         store.save_day(ds, day)
         print(day["note"])
         return "\n\n".join(msgs) or None
@@ -101,7 +109,7 @@ def morning(src, d: Date, model):
                      "picks": [{k: h[k] for k in ("no", "horse", "driver", "prob", "crowd", "crowdEst", "edge", "odds", "why", "factors")} for h in ch],
                      "field": [{k: h[k] for k in ("no", "horse", "prob", "crowd", "edge", "odds", "factors")} for h in field],
                      "favourite": fav, "winner": None, "winnerNo": None, "winnerOdds": None})
-    game = {"game": GAME_NAME[pool["kind"]], "poolId": pool["id"], "track": card["track"], "country": card["country"],
+    game = {"game": GAME_NAME[pool["kind"]], "poolId": pool["id"], "cardId": card["id"], "track": card["track"], "country": card["country"],
             "jackpot": pool["jackpot"], "legs": legs, "rows": nrows, "stakePerRow": row_price, "priceEst": price_est,
             "cost": round(nrows * row_price, 2), "status": "pending", "legsCorrect": None, "payout": None,
             "ret": None, "poolPer1": None, "accaPer1": None}
@@ -195,7 +203,7 @@ def evening(src, d: Date, model, quiet_if_nodata=False):
     for g in day["toto"]:
         if g["status"] in ("won", "lost"):
             continue
-        cards = api.cards(src, ds)
+        cards = [c for c in api.cards(src, ds) if g.get("cardId") in (None, c["id"])]
         race_by_id = {}
         for c in cards:
             for r in api.races(src, c["id"]):

@@ -153,6 +153,8 @@ def cards(src, date):
             "id": pick(c, "cardId", "id"),
             "track": pick(c, "trackName", "track", "name", default="?"),
             "country": str(pick(c, "country", "countryCode", default="FI")).upper()[:2],
+            "raceType": str(pick(c, "raceType", default="TROT")).upper(),
+            "totoPools": [pool_kind({"poolType": t}) for t in (pick(c, "totoPools", default=None) or [])],
             "raw": c,
         })
     return [c for c in out if c["id"] is not None]
