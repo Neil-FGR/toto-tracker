@@ -1,0 +1,58 @@
+name: Toto tracker
+
+on:
+  schedule:
+    - cron: "12 7 * * *"    # morning picks   (09:12 Helsinki in winter, 10:12 in summer)
+    - cron: "12 12 * * *"   # midday check    (14:12 / 15:12)
+    - cron: "42 21 * * *"   # evening results (23:42 / 00:42)
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "Which step to run"
+        required: true
+        default: probe
+        type: choice
+        options: [probe, morning, midday, evening]
+      date:
+        description: "Date YYYY-MM-DD (blank = today)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick step
+        id: s
+        run: |
+          case "${{ github.event.schedule }}" in
+            "12 7 * * *")  echo "step=morning" >> $GITHUB_OUTPUT ;;
+            "12 12 * * *") echo "step=midday"  >> $GITHUB_OUTPUT ;;
+            "42 21 * * *") echo "step=evening" >> $GITHUB_OUTPUT ;;
+            *)             echo "step=${{ inputs.step }}" >> $GITHUB_OUTPUT ;;
+          esac
+      - name: Run
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then D="--date ${{ inputs.date }}"; fi
+          python run.py ${{ steps.s.outputs.step }} $D
+      - name: Save results
+        run: |
+          git config user.name "toto-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data
+          if [ -d raw ]; then git add raw; fi
+          git diff --cached --quiet || git commit -m "${{ steps.s.outputs.step }} $(date -u +%F)"
+          git pull --rebase --quiet && git push
