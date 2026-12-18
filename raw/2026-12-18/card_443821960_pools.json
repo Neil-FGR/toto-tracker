@@ -1,0 +1,2190 @@
+{
+ "collection": [
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640479,
+   "firstRaceStartTime": 1797605100000,
+   "mergedPools": [
+    {
+     "poolId": 228792213,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792129,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792122,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792423,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792304,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 28036,
+   "operatorMaintenance": false,
+   "poolId": 228792213,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477640479,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640486,
+   "firstRaceStartTime": 1797606420000,
+   "mergedPools": [
+    {
+     "poolId": 228792738,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792745,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792332,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792255,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792724,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 32345,
+   "operatorMaintenance": false,
+   "poolId": 228792738,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477640486,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640493,
+   "firstRaceStartTime": 1797607620000,
+   "mergedPools": [
+    {
+     "poolId": 228792864,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792388,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792528,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792766,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792626,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 16761,
+   "operatorMaintenance": false,
+   "poolId": 228792864,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477640493,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640500,
+   "firstRaceStartTime": 1797608820000,
+   "mergedPools": [
+    {
+     "poolId": 228792983,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792990,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792997,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792668,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792906,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 42458,
+   "operatorMaintenance": false,
+   "poolId": 228792983,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477640500,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640507,
+   "firstRaceStartTime": 1797610020000,
+   "mergedPools": [
+    {
+     "poolId": 228792934,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793256,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793263,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793025,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793396,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 21182,
+   "operatorMaintenance": false,
+   "poolId": 228792934,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477640507,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640514,
+   "firstRaceStartTime": 1797611220000,
+   "mergedPools": [
+    {
+     "poolId": 228793053,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793424,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793291,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792969,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793417,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 45288,
+   "operatorMaintenance": false,
+   "poolId": 228793053,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477640514,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640521,
+   "firstRaceStartTime": 1797612300000,
+   "mergedPools": [
+    {
+     "poolId": 228793193,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793333,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793571,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793095,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793452,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 15755,
+   "operatorMaintenance": false,
+   "poolId": 228793193,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477640521,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640528,
+   "firstRaceStartTime": 1797613380000,
+   "mergedPools": [
+    {
+     "poolId": 228793599,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793487,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793704,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793375,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793368,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 22326,
+   "operatorMaintenance": false,
+   "poolId": 228793599,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477640528,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640479,
+   "firstRaceStartTime": 1797605100000,
+   "mergedPools": [
+    {
+     "poolId": 228792213,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792129,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792122,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792423,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792304,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 28036,
+   "operatorMaintenance": false,
+   "poolId": 228792129,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477640479,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640486,
+   "firstRaceStartTime": 1797606420000,
+   "mergedPools": [
+    {
+     "poolId": 228792738,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792745,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792332,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792255,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792724,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 32345,
+   "operatorMaintenance": false,
+   "poolId": 228792745,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477640486,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640493,
+   "firstRaceStartTime": 1797607620000,
+   "mergedPools": [
+    {
+     "poolId": 228792864,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792388,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792528,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792766,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792626,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 16761,
+   "operatorMaintenance": false,
+   "poolId": 228792388,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477640493,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640500,
+   "firstRaceStartTime": 1797608820000,
+   "mergedPools": [
+    {
+     "poolId": 228792983,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792990,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792997,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792668,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792906,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 42458,
+   "operatorMaintenance": false,
+   "poolId": 228792990,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477640500,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640507,
+   "firstRaceStartTime": 1797610020000,
+   "mergedPools": [
+    {
+     "poolId": 228792934,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793256,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793263,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793025,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793396,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 21182,
+   "operatorMaintenance": false,
+   "poolId": 228793256,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477640507,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640514,
+   "firstRaceStartTime": 1797611220000,
+   "mergedPools": [
+    {
+     "poolId": 228793053,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793424,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793291,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792969,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793417,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 45288,
+   "operatorMaintenance": false,
+   "poolId": 228793424,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477640514,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640521,
+   "firstRaceStartTime": 1797612300000,
+   "mergedPools": [
+    {
+     "poolId": 228793193,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793333,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793571,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793095,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793452,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 15755,
+   "operatorMaintenance": false,
+   "poolId": 228793333,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477640521,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640528,
+   "firstRaceStartTime": 1797613380000,
+   "mergedPools": [
+    {
+     "poolId": 228793599,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793487,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793704,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793375,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793368,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 22326,
+   "operatorMaintenance": false,
+   "poolId": 228793487,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477640528,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640479,
+   "firstRaceStartTime": 1797605100000,
+   "mergedPools": [
+    {
+     "poolId": 228792213,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792129,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792122,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792423,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792304,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 28036,
+   "operatorMaintenance": false,
+   "poolId": 228792122,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477640479,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640486,
+   "firstRaceStartTime": 1797606420000,
+   "mergedPools": [
+    {
+     "poolId": 228792738,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792745,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792332,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792255,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792724,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 32345,
+   "operatorMaintenance": false,
+   "poolId": 228792332,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477640486,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640493,
+   "firstRaceStartTime": 1797607620000,
+   "mergedPools": [
+    {
+     "poolId": 228792864,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792388,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792528,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792766,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792626,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 16761,
+   "operatorMaintenance": false,
+   "poolId": 228792528,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477640493,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640500,
+   "firstRaceStartTime": 1797608820000,
+   "mergedPools": [
+    {
+     "poolId": 228792983,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792990,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792997,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792668,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792906,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 42458,
+   "operatorMaintenance": false,
+   "poolId": 228792997,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477640500,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640507,
+   "firstRaceStartTime": 1797610020000,
+   "mergedPools": [
+    {
+     "poolId": 228792934,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793256,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793263,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793025,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793396,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 21182,
+   "operatorMaintenance": false,
+   "poolId": 228793263,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477640507,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640514,
+   "firstRaceStartTime": 1797611220000,
+   "mergedPools": [
+    {
+     "poolId": 228793053,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793424,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793291,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792969,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793417,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 45288,
+   "operatorMaintenance": false,
+   "poolId": 228793291,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477640514,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640521,
+   "firstRaceStartTime": 1797612300000,
+   "mergedPools": [
+    {
+     "poolId": 228793193,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793333,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793571,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793095,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793452,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 15755,
+   "operatorMaintenance": false,
+   "poolId": 228793571,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477640521,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640528,
+   "firstRaceStartTime": 1797613380000,
+   "mergedPools": [
+    {
+     "poolId": 228793599,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793487,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793704,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793375,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793368,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 22326,
+   "operatorMaintenance": false,
+   "poolId": 228793704,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477640528,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRO",
+    "TRR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640479,
+   "firstRaceStartTime": 1797605100000,
+   "mergedPools": [
+    {
+     "poolId": 228792213,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792129,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792122,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792423,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792304,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 28036,
+   "operatorMaintenance": false,
+   "poolId": 228792423,
+   "poolName": "Troikka",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRO",
+   "races": [
+    {
+     "raceId": 3477640479,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRO",
+    "TRR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640486,
+   "firstRaceStartTime": 1797606420000,
+   "mergedPools": [
+    {
+     "poolId": 228792738,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792745,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792332,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792255,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792724,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 32345,
+   "operatorMaintenance": false,
+   "poolId": 228792255,
+   "poolName": "Troikka",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRO",
+   "races": [
+    {
+     "raceId": 3477640486,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRO",
+    "TRR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640493,
+   "firstRaceStartTime": 1797607620000,
+   "mergedPools": [
+    {
+     "poolId": 228792864,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792388,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792528,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792766,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792626,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 16761,
+   "operatorMaintenance": false,
+   "poolId": 228792766,
+   "poolName": "Troikka",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRO",
+   "races": [
+    {
+     "raceId": 3477640493,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRO",
+    "TRR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640500,
+   "firstRaceStartTime": 1797608820000,
+   "mergedPools": [
+    {
+     "poolId": 228792983,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792990,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792997,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792668,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792906,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 42458,
+   "operatorMaintenance": false,
+   "poolId": 228792668,
+   "poolName": "Troikka",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRO",
+   "races": [
+    {
+     "raceId": 3477640500,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRO",
+    "TRR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640507,
+   "firstRaceStartTime": 1797610020000,
+   "mergedPools": [
+    {
+     "poolId": 228792934,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793256,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793263,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793025,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793396,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 21182,
+   "operatorMaintenance": false,
+   "poolId": 228793025,
+   "poolName": "Troikka",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRO",
+   "races": [
+    {
+     "raceId": 3477640507,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRO",
+    "TRR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640514,
+   "firstRaceStartTime": 1797611220000,
+   "mergedPools": [
+    {
+     "poolId": 228793053,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793424,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793291,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792969,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793417,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 45288,
+   "operatorMaintenance": false,
+   "poolId": 228792969,
+   "poolName": "Troikka",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRO",
+   "races": [
+    {
+     "raceId": 3477640514,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRO",
+    "TRR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640521,
+   "firstRaceStartTime": 1797612300000,
+   "mergedPools": [
+    {
+     "poolId": 228793193,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793333,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793571,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793095,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793452,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 15755,
+   "operatorMaintenance": false,
+   "poolId": 228793095,
+   "poolName": "Troikka",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRO",
+   "races": [
+    {
+     "raceId": 3477640521,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRO",
+    "TRR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640528,
+   "firstRaceStartTime": 1797613380000,
+   "mergedPools": [
+    {
+     "poolId": 228793599,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793487,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793704,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793375,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793368,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 22326,
+   "operatorMaintenance": false,
+   "poolId": 228793375,
+   "poolName": "Troikka",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRO",
+   "races": [
+    {
+     "raceId": 3477640528,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "EKS",
+    "EKR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640479,
+   "firstRaceStartTime": 1797605100000,
+   "mergedPools": [
+    {
+     "poolId": 228792213,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792129,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792122,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792423,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792304,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 28036,
+   "operatorMaintenance": false,
+   "poolId": 228792304,
+   "poolName": "Eksakta",
+   "poolStatus": "CONNECTED",
+   "poolType": "EKS",
+   "races": [
+    {
+     "raceId": 3477640479,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "EKS",
+    "EKR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640486,
+   "firstRaceStartTime": 1797606420000,
+   "mergedPools": [
+    {
+     "poolId": 228792738,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792745,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792332,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792255,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792724,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 32345,
+   "operatorMaintenance": false,
+   "poolId": 228792724,
+   "poolName": "Eksakta",
+   "poolStatus": "CONNECTED",
+   "poolType": "EKS",
+   "races": [
+    {
+     "raceId": 3477640486,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "EKS",
+    "EKR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640493,
+   "firstRaceStartTime": 1797607620000,
+   "mergedPools": [
+    {
+     "poolId": 228792864,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792388,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792528,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792766,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792626,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 16761,
+   "operatorMaintenance": false,
+   "poolId": 228792626,
+   "poolName": "Eksakta",
+   "poolStatus": "CONNECTED",
+   "poolType": "EKS",
+   "races": [
+    {
+     "raceId": 3477640493,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "EKS",
+    "EKR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640500,
+   "firstRaceStartTime": 1797608820000,
+   "mergedPools": [
+    {
+     "poolId": 228792983,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228792990,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228792997,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792668,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228792906,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 42458,
+   "operatorMaintenance": false,
+   "poolId": 228792906,
+   "poolName": "Eksakta",
+   "poolStatus": "CONNECTED",
+   "poolType": "EKS",
+   "races": [
+    {
+     "raceId": 3477640500,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "EKS",
+    "EKR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640507,
+   "firstRaceStartTime": 1797610020000,
+   "mergedPools": [
+    {
+     "poolId": 228792934,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793256,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793263,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793025,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793396,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 21182,
+   "operatorMaintenance": false,
+   "poolId": 228793396,
+   "poolName": "Eksakta",
+   "poolStatus": "CONNECTED",
+   "poolType": "EKS",
+   "races": [
+    {
+     "raceId": 3477640507,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "EKS",
+    "EKR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640514,
+   "firstRaceStartTime": 1797611220000,
+   "mergedPools": [
+    {
+     "poolId": 228793053,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793424,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793291,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228792969,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793417,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 45288,
+   "operatorMaintenance": false,
+   "poolId": 228793417,
+   "poolName": "Eksakta",
+   "poolStatus": "CONNECTED",
+   "poolType": "EKS",
+   "races": [
+    {
+     "raceId": 3477640514,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "EKS",
+    "EKR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640521,
+   "firstRaceStartTime": 1797612300000,
+   "mergedPools": [
+    {
+     "poolId": 228793193,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793333,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793571,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793095,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793452,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 15755,
+   "operatorMaintenance": false,
+   "poolId": 228793452,
+   "poolName": "Eksakta",
+   "poolStatus": "CONNECTED",
+   "poolType": "EKS",
+   "races": [
+    {
+     "raceId": 3477640521,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "EKS",
+    "EKR"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640528,
+   "firstRaceStartTime": 1797613380000,
+   "mergedPools": [
+    {
+     "poolId": 228793599,
+     "poolName": "Voittaja"
+    },
+    {
+     "poolId": 228793487,
+     "poolName": "Sija"
+    },
+    {
+     "poolId": 228793704,
+     "poolName": "Kaksari"
+    },
+    {
+     "poolId": 228793375,
+     "poolName": "Troikka"
+    },
+    {
+     "poolId": 228793368,
+     "poolName": "Eksakta"
+    }
+   ],
+   "netSales": 22326,
+   "operatorMaintenance": false,
+   "poolId": 228793368,
+   "poolName": "Eksakta",
+   "poolStatus": "CONNECTED",
+   "poolType": "EKS",
+   "races": [
+    {
+     "raceId": 3477640528,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "allowsPikapeli": true,
+   "betTypes": [
+    "T4",
+    "T4P"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640500,
+   "firstRaceStartTime": 1797608820000,
+   "hasCombinations": false,
+   "netPool": 206959,
+   "netSales": 275940,
+   "operatorMaintenance": false,
+   "poolId": 228792801,
+   "poolName": "Toto4",
+   "poolStatus": "CONNECTED",
+   "poolType": "T4",
+   "races": [
+    {
+     "raceId": 3477640500,
+     "raceNumber": 4
+    },
+    {
+     "raceId": 3477640507,
+     "raceNumber": 5
+    },
+    {
+     "raceId": 3477640514,
+     "raceNumber": 6
+    },
+    {
+     "raceId": 3477640521,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "bettingLimitRule": {
+     "combinationPercentage": 0,
+     "maximumNumberOfCombinations": 0,
+     "maximumNumberOfSystems": 500,
+     "maximumNumberPerCombination": 0
+    },
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 20
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "allowsPikapeli": true,
+   "betTypes": [
+    "T5",
+    "T5P"
+   ],
+   "cardId": 443821960,
+   "firstRaceId": 3477640486,
+   "firstRaceStartTime": 1797606420000,
+   "hasCombinations": false,
+   "netPool": 189750,
+   "netSales": 291918,
+   "operatorMaintenance": false,
+   "poolId": 228792731,
+   "poolName": "Toto5",
+   "poolStatus": "CONNECTED",
+   "poolType": "T5",
+   "races": [
+    {
+     "raceId": 3477640486,
+     "raceNumber": 2
+    },
+    {
+     "raceId": 3477640493,
+     "raceNumber": 3
+    },
+    {
+     "raceId": 3477640500,
+     "raceNumber": 4
+    },
+    {
+     "raceId": 3477640507,
+     "raceNumber": 5
+    },
+    {
+     "raceId": 3477640514,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "bettingLimitRule": {
+     "combinationPercentage": 0,
+     "maximumNumberOfCombinations": 0,
+     "maximumNumberOfSystems": 500,
+     "maximumNumberPerCombination": 0
+    },
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 10
+   }
+  }
+ ]
+}

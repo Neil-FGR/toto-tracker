@@ -1,0 +1,1716 @@
+{
+ "collection": [
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665189,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 8915559,
+   "netSales": 10372961,
+   "operatorMaintenance": false,
+   "poolId": 228797771,
+   "poolName": "Voittaja",
+   "poolStatus": "FINAL",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477665189,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665336,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 7736296,
+   "netSales": 9000927,
+   "operatorMaintenance": false,
+   "poolId": 228798016,
+   "poolName": "Voittaja",
+   "poolStatus": "FINAL",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477665336,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665343,
+   "firstRaceStartTime": 1797593760000,
+   "netPool": 894925,
+   "netSales": 1041216,
+   "operatorMaintenance": false,
+   "poolId": 228798065,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477665343,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665350,
+   "firstRaceStartTime": 1797595680000,
+   "netPool": 733675,
+   "netSales": 853607,
+   "operatorMaintenance": false,
+   "poolId": 228798303,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477665350,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665357,
+   "firstRaceStartTime": 1797597780000,
+   "netPool": 503902,
+   "netSales": 586274,
+   "operatorMaintenance": false,
+   "poolId": 228798716,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477665357,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665364,
+   "firstRaceStartTime": 1797599880000,
+   "netPool": 461208,
+   "netSales": 536601,
+   "operatorMaintenance": false,
+   "poolId": 228798758,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477665364,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665371,
+   "firstRaceStartTime": 1797601980000,
+   "netPool": 415237,
+   "netSales": 483115,
+   "operatorMaintenance": false,
+   "poolId": 228799276,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477665371,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": false,
+   "betTypes": [
+    "VOI",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665378,
+   "firstRaceStartTime": 1797604080000,
+   "netPool": 342958,
+   "netSales": 399021,
+   "operatorMaintenance": false,
+   "poolId": 228798828,
+   "poolName": "Voittaja",
+   "poolStatus": "CONNECTED",
+   "poolType": "VOI",
+   "races": [
+    {
+     "raceId": 3477665378,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665189,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 6704235,
+   "netSales": 7800158,
+   "operatorMaintenance": false,
+   "poolId": 228797442,
+   "poolName": "Sija",
+   "poolStatus": "FINAL",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477665189,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665336,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 5570250,
+   "netSales": 6480803,
+   "operatorMaintenance": false,
+   "poolId": 228797904,
+   "poolName": "Sija",
+   "poolStatus": "FINAL",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477665336,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665343,
+   "firstRaceStartTime": 1797593760000,
+   "netPool": 830363,
+   "netSales": 966101,
+   "operatorMaintenance": false,
+   "poolId": 228797841,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477665343,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665350,
+   "firstRaceStartTime": 1797595680000,
+   "netPool": 854958,
+   "netSales": 994716,
+   "operatorMaintenance": false,
+   "poolId": 228798002,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477665350,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665357,
+   "firstRaceStartTime": 1797597780000,
+   "netPool": 556395,
+   "netSales": 647348,
+   "operatorMaintenance": false,
+   "poolId": 228798499,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477665357,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665364,
+   "firstRaceStartTime": 1797599880000,
+   "netPool": 554971,
+   "netSales": 645691,
+   "operatorMaintenance": false,
+   "poolId": 228798555,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477665364,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665371,
+   "firstRaceStartTime": 1797601980000,
+   "netPool": 477680,
+   "netSales": 555766,
+   "operatorMaintenance": false,
+   "poolId": 228798912,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477665371,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": false,
+   "betTypes": [
+    "SIJ",
+    "VS"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665378,
+   "firstRaceStartTime": 1797604080000,
+   "netPool": 451960,
+   "netSales": 525841,
+   "operatorMaintenance": false,
+   "poolId": 228799206,
+   "poolName": "Sija",
+   "poolStatus": "CONNECTED",
+   "poolType": "SIJ",
+   "races": [
+    {
+     "raceId": 3477665378,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665189,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 3551365,
+   "netSales": 4799143,
+   "operatorMaintenance": false,
+   "poolId": 228797883,
+   "poolName": "Kaksari",
+   "poolStatus": "FINAL",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477665189,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665336,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 2846589,
+   "netSales": 3846743,
+   "operatorMaintenance": false,
+   "poolId": 228797911,
+   "poolName": "Kaksari",
+   "poolStatus": "FINAL",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477665336,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665343,
+   "firstRaceStartTime": 1797593760000,
+   "netPool": 265566,
+   "netSales": 358873,
+   "operatorMaintenance": false,
+   "poolId": 228797953,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477665343,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665350,
+   "firstRaceStartTime": 1797595680000,
+   "netPool": 212470,
+   "netSales": 287122,
+   "operatorMaintenance": false,
+   "poolId": 228797995,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477665350,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665357,
+   "firstRaceStartTime": 1797597780000,
+   "netPool": 138414,
+   "netSales": 187046,
+   "operatorMaintenance": false,
+   "poolId": 228798282,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477665357,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665364,
+   "firstRaceStartTime": 1797599880000,
+   "netPool": 152108,
+   "netSales": 205552,
+   "operatorMaintenance": false,
+   "poolId": 228798422,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477665364,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665371,
+   "firstRaceStartTime": 1797601980000,
+   "netPool": 146894,
+   "netSales": 198506,
+   "operatorMaintenance": false,
+   "poolId": 228798793,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477665371,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": true,
+   "allowsFractions": true,
+   "betTypes": [
+    "KAK",
+    "KPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665378,
+   "firstRaceStartTime": 1797604080000,
+   "netPool": 125301,
+   "netSales": 169327,
+   "operatorMaintenance": false,
+   "poolId": 228799318,
+   "poolName": "Kaksari",
+   "poolStatus": "CONNECTED",
+   "poolType": "KAK",
+   "races": [
+    {
+     "raceId": 3477665378,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "SPA",
+    "SPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665189,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 4198896,
+   "netSales": 5674184,
+   "operatorMaintenance": false,
+   "poolId": 228797449,
+   "poolName": "Sijapari",
+   "poolStatus": "FINAL",
+   "poolType": "SPA",
+   "races": [
+    {
+     "raceId": 3477665189,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "SPA",
+    "SPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665336,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 3401334,
+   "netSales": 4596398,
+   "operatorMaintenance": false,
+   "poolId": 228797792,
+   "poolName": "Sijapari",
+   "poolStatus": "FINAL",
+   "poolType": "SPA",
+   "races": [
+    {
+     "raceId": 3477665336,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "SPA",
+    "SPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665343,
+   "firstRaceStartTime": 1797593760000,
+   "netPool": 531137,
+   "netSales": 717754,
+   "operatorMaintenance": false,
+   "poolId": 228798058,
+   "poolName": "Sijapari",
+   "poolStatus": "CONNECTED",
+   "poolType": "SPA",
+   "races": [
+    {
+     "raceId": 3477665343,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "SPA",
+    "SPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665350,
+   "firstRaceStartTime": 1797595680000,
+   "netPool": 438691,
+   "netSales": 592826,
+   "operatorMaintenance": false,
+   "poolId": 228798576,
+   "poolName": "Sijapari",
+   "poolStatus": "CONNECTED",
+   "poolType": "SPA",
+   "races": [
+    {
+     "raceId": 3477665350,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "SPA",
+    "SPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665357,
+   "firstRaceStartTime": 1797597780000,
+   "netPool": 303955,
+   "netSales": 410751,
+   "operatorMaintenance": false,
+   "poolId": 228798485,
+   "poolName": "Sijapari",
+   "poolStatus": "CONNECTED",
+   "poolType": "SPA",
+   "races": [
+    {
+     "raceId": 3477665357,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "SPA",
+    "SPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665364,
+   "firstRaceStartTime": 1797599880000,
+   "netPool": 250320,
+   "netSales": 338271,
+   "operatorMaintenance": false,
+   "poolId": 228798877,
+   "poolName": "Sijapari",
+   "poolStatus": "CONNECTED",
+   "poolType": "SPA",
+   "races": [
+    {
+     "raceId": 3477665364,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "SPA",
+    "SPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665371,
+   "firstRaceStartTime": 1797601980000,
+   "netPool": 284615,
+   "netSales": 384616,
+   "operatorMaintenance": false,
+   "poolId": 228799024,
+   "poolName": "Sijapari",
+   "poolStatus": "CONNECTED",
+   "poolType": "SPA",
+   "races": [
+    {
+     "raceId": 3477665371,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "SPA",
+    "SPR"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665378,
+   "firstRaceStartTime": 1797604080000,
+   "netPool": 274665,
+   "netSales": 371170,
+   "operatorMaintenance": false,
+   "poolId": 228798835,
+   "poolName": "Sijapari",
+   "poolStatus": "CONNECTED",
+   "poolType": "SPA",
+   "races": [
+    {
+     "raceId": 3477665378,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "S24"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665189,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 3234187,
+   "netSales": 4482588,
+   "operatorMaintenance": false,
+   "poolId": 228797645,
+   "poolName": "2/4",
+   "poolStatus": "FINAL",
+   "poolType": "S24",
+   "races": [
+    {
+     "raceId": 3477665189,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "S24"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665336,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 1995799,
+   "netSales": 2766181,
+   "operatorMaintenance": false,
+   "poolId": 228797589,
+   "poolName": "2/4",
+   "poolStatus": "FINAL",
+   "poolType": "S24",
+   "races": [
+    {
+     "raceId": 3477665336,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "S24"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665343,
+   "firstRaceStartTime": 1797593760000,
+   "netPool": 407213,
+   "netSales": 564398,
+   "operatorMaintenance": false,
+   "poolId": 228798184,
+   "poolName": "2/4",
+   "poolStatus": "CONNECTED",
+   "poolType": "S24",
+   "races": [
+    {
+     "raceId": 3477665343,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "S24"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665350,
+   "firstRaceStartTime": 1797595680000,
+   "netPool": 284269,
+   "netSales": 393998,
+   "operatorMaintenance": false,
+   "poolId": 228798114,
+   "poolName": "2/4",
+   "poolStatus": "CONNECTED",
+   "poolType": "S24",
+   "races": [
+    {
+     "raceId": 3477665350,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "S24"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665357,
+   "firstRaceStartTime": 1797597780000,
+   "netPool": 172349,
+   "netSales": 238877,
+   "operatorMaintenance": false,
+   "poolId": 228798723,
+   "poolName": "2/4",
+   "poolStatus": "CONNECTED",
+   "poolType": "S24",
+   "races": [
+    {
+     "raceId": 3477665357,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "S24"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665364,
+   "firstRaceStartTime": 1797599880000,
+   "netPool": 139825,
+   "netSales": 193798,
+   "operatorMaintenance": false,
+   "poolId": 228798562,
+   "poolName": "2/4",
+   "poolStatus": "CONNECTED",
+   "poolType": "S24",
+   "races": [
+    {
+     "raceId": 3477665364,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "S24"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665371,
+   "firstRaceStartTime": 1797601980000,
+   "netPool": 153628,
+   "netSales": 212930,
+   "operatorMaintenance": false,
+   "poolId": 228799157,
+   "poolName": "2/4",
+   "poolStatus": "CONNECTED",
+   "poolType": "S24",
+   "races": [
+    {
+     "raceId": 3477665371,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "S24"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665378,
+   "firstRaceStartTime": 1797604080000,
+   "netPool": 158603,
+   "netSales": 219825,
+   "operatorMaintenance": false,
+   "poolId": 228799213,
+   "poolName": "2/4",
+   "poolStatus": "CONNECTED",
+   "poolType": "S24",
+   "races": [
+    {
+     "raceId": 3477665378,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRI"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665189,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 1066717,
+   "netSales": 1543730,
+   "operatorMaintenance": false,
+   "poolId": 228797288,
+   "poolName": "Tripla",
+   "poolStatus": "FINAL",
+   "poolType": "TRI",
+   "races": [
+    {
+     "raceId": 3477665189,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRI"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665336,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 977747,
+   "netSales": 1414974,
+   "operatorMaintenance": false,
+   "poolId": 228798030,
+   "poolName": "Tripla",
+   "poolStatus": "FINAL",
+   "poolType": "TRI",
+   "races": [
+    {
+     "raceId": 3477665336,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRI"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665343,
+   "firstRaceStartTime": 1797593760000,
+   "netPool": 110473,
+   "netSales": 159875,
+   "operatorMaintenance": false,
+   "poolId": 228797687,
+   "poolName": "Tripla",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRI",
+   "races": [
+    {
+     "raceId": 3477665343,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRI"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665350,
+   "firstRaceStartTime": 1797595680000,
+   "netPool": 95131,
+   "netSales": 137672,
+   "operatorMaintenance": false,
+   "poolId": 228798583,
+   "poolName": "Tripla",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRI",
+   "races": [
+    {
+     "raceId": 3477665350,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRI"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665357,
+   "firstRaceStartTime": 1797597780000,
+   "netPool": 65631,
+   "netSales": 94980,
+   "operatorMaintenance": false,
+   "poolId": 228798492,
+   "poolName": "Tripla",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRI",
+   "races": [
+    {
+     "raceId": 3477665357,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRI"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665364,
+   "firstRaceStartTime": 1797599880000,
+   "netPool": 70378,
+   "netSales": 101850,
+   "operatorMaintenance": false,
+   "poolId": 228798751,
+   "poolName": "Tripla",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRI",
+   "races": [
+    {
+     "raceId": 3477665364,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRI"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665371,
+   "firstRaceStartTime": 1797601980000,
+   "netPool": 57339,
+   "netSales": 82981,
+   "operatorMaintenance": false,
+   "poolId": 228798919,
+   "poolName": "Tripla",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRI",
+   "races": [
+    {
+     "raceId": 3477665371,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "TRI"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665378,
+   "firstRaceStartTime": 1797604080000,
+   "netPool": 66258,
+   "netSales": 95888,
+   "operatorMaintenance": false,
+   "poolId": 228799227,
+   "poolName": "Tripla",
+   "poolStatus": "CONNECTED",
+   "poolType": "TRI",
+   "races": [
+    {
+     "raceId": 3477665378,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 50
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "MLT"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665189,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 3929105,
+   "netSales": 6035492,
+   "operatorMaintenance": false,
+   "poolId": 228797561,
+   "poolName": "V4",
+   "poolStatus": "FINAL",
+   "poolType": "MLT",
+   "races": [
+    {
+     "raceId": 3477665189,
+     "raceNumber": 1
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "MLT"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665343,
+   "firstRaceStartTime": 1797593760000,
+   "netPool": 492133,
+   "netSales": 755965,
+   "operatorMaintenance": false,
+   "poolId": 228798072,
+   "poolName": "V4",
+   "poolStatus": "CONNECTED",
+   "poolType": "MLT",
+   "races": [
+    {
+     "raceId": 3477665343,
+     "raceNumber": 3
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "MLT"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665350,
+   "firstRaceStartTime": 1797595680000,
+   "netPool": 279886,
+   "netSales": 429933,
+   "operatorMaintenance": false,
+   "poolId": 228798240,
+   "poolName": "V4",
+   "poolStatus": "CONNECTED",
+   "poolType": "MLT",
+   "races": [
+    {
+     "raceId": 3477665350,
+     "raceNumber": 4
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "MLT"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665357,
+   "firstRaceStartTime": 1797597780000,
+   "netPool": 177789,
+   "netSales": 273102,
+   "operatorMaintenance": false,
+   "poolId": 228798275,
+   "poolName": "V4",
+   "poolStatus": "CONNECTED",
+   "poolType": "MLT",
+   "races": [
+    {
+     "raceId": 3477665357,
+     "raceNumber": 5
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "MLT"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665371,
+   "firstRaceStartTime": 1797601980000,
+   "netPool": 142740,
+   "netSales": 219263,
+   "operatorMaintenance": false,
+   "poolId": 228799164,
+   "poolName": "V4",
+   "poolStatus": "CONNECTED",
+   "poolType": "MLT",
+   "races": [
+    {
+     "raceId": 3477665371,
+     "raceNumber": 7
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "MLT"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665378,
+   "firstRaceStartTime": 1797604080000,
+   "netPool": 170073,
+   "netSales": 261250,
+   "operatorMaintenance": false,
+   "poolId": 228799073,
+   "poolName": "V4",
+   "poolStatus": "CONNECTED",
+   "poolType": "MLT",
+   "races": [
+    {
+     "raceId": 3477665378,
+     "raceNumber": 8
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "MML"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665336,
+   "firstRaceStartTime": 1797592380000,
+   "netPool": 2839578,
+   "netSales": 4361871,
+   "operatorMaintenance": false,
+   "poolId": 228797582,
+   "poolName": "Mini V4",
+   "poolStatus": "FINAL",
+   "poolType": "MML",
+   "races": [
+    {
+     "raceId": 3477665336,
+     "raceNumber": 2
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  },
+  {
+   "allowsBetfile": true,
+   "allowsCalculator": false,
+   "allowsFractions": true,
+   "betTypes": [
+    "MML"
+   ],
+   "cardId": 443826580,
+   "firstRaceId": 3477665364,
+   "firstRaceStartTime": 1797599880000,
+   "netPool": 132646,
+   "netSales": 203758,
+   "operatorMaintenance": false,
+   "poolId": 228798674,
+   "poolName": "Mini V4",
+   "poolStatus": "CONNECTED",
+   "poolType": "MML",
+   "races": [
+    {
+     "raceId": 3477665364,
+     "raceNumber": 6
+    }
+   ],
+   "rules": {
+    "allowsCentsWagering": true,
+    "maximumCostAmount": 1000000,
+    "maximumStake": 1000000,
+    "minimumStake": 100
+   }
+  }
+ ]
+}
