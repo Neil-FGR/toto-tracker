@@ -1,30 +1,30 @@
 {
  "poolId": 228789063,
  "poolType": "VOI",
- "netSales": 70857,
- "netPool": 61645,
- "updatedString": "2026-12-19T15:14:28",
- "updated": 1797686068565,
+ "netSales": 221041,
+ "netPool": 192305,
+ "updatedString": "2026-12-19T15:51:20",
+ "updated": 1797688280300,
  "odds": [
   {
    "runnerNumber": 1,
-   "probable": 1120,
-   "amount": 5500,
-   "t4percent": 1427,
+   "probable": 827,
+   "amount": 23233,
+   "t4percent": 1576,
    "t75percent": 1079
   },
   {
    "runnerNumber": 2,
-   "probable": 2465,
-   "amount": 2500,
-   "t4percent": 236,
+   "probable": 2828,
+   "amount": 6800,
+   "t4percent": 209,
    "t75percent": 129
   },
   {
    "runnerNumber": 3,
-   "probable": 4720,
-   "amount": 1306,
-   "t4percent": 130,
+   "probable": 7106,
+   "amount": 2706,
+   "t4percent": 141,
    "t75percent": 61
   },
   {
@@ -36,51 +36,51 @@
   },
   {
    "runnerNumber": 5,
-   "probable": 154,
-   "amount": 39900,
-   "t4percent": 4826,
+   "probable": 173,
+   "amount": 111101,
+   "t4percent": 4816,
    "t75percent": 6542
   },
   {
    "runnerNumber": 6,
-   "probable": 1578,
-   "amount": 3906,
-   "t4percent": 373,
+   "probable": 1615,
+   "amount": 11906,
+   "t4percent": 335,
    "t75percent": 140
   },
   {
    "runnerNumber": 7,
-   "probable": 1813,
-   "amount": 3400,
-   "t4percent": 548,
+   "probable": 1831,
+   "amount": 10500,
+   "t4percent": 503,
    "t75percent": 185
   },
   {
    "runnerNumber": 8,
-   "probable": 2568,
-   "amount": 2400,
-   "t4percent": 404,
+   "probable": 2262,
+   "amount": 8500,
+   "t4percent": 361,
    "t75percent": 181
   },
   {
    "runnerNumber": 9,
-   "probable": 4741,
-   "amount": 1300,
-   "t4percent": 134,
+   "probable": 3315,
+   "amount": 5800,
+   "t4percent": 202,
    "t75percent": 104
   },
   {
    "runnerNumber": 10,
-   "probable": 3852,
-   "amount": 1600,
-   "t4percent": 46,
+   "probable": 6631,
+   "amount": 2900,
+   "t4percent": 38,
    "t75percent": 15
   },
   {
    "runnerNumber": 11,
-   "probable": 681,
-   "amount": 9045,
-   "t4percent": 1878,
+   "probable": 511,
+   "amount": 37595,
+   "t4percent": 1819,
    "t75percent": 1565
   },
   {
