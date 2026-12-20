@@ -1,0 +1,60 @@
+{
+ "allowsBetfile": true,
+ "allowsCalculator": true,
+ "allowsFractions": true,
+ "allowsPikapeli": true,
+ "betTypes": [
+  "T75",
+  "T75P",
+  "T7"
+ ],
+ "cardId": 443820567,
+ "firstRaceId": 3477633360,
+ "firstRaceStartTime": 1797772680000,
+ "hasCombinations": true,
+ "jackpot": 2793558,
+ "netPool": 13638010,
+ "netPoolMajorOnly": 9727790,
+ "netSales": 16683774,
+ "operatorMaintenance": false,
+ "poolId": 228788335,
+ "poolName": "Toto75",
+ "poolStatus": "FINAL",
+ "poolType": "T75",
+ "races": [
+  {
+   "raceId": 3477633360,
+   "raceNumber": 5
+  },
+  {
+   "raceId": 3477633367,
+   "raceNumber": 6
+  },
+  {
+   "raceId": 3477633374,
+   "raceNumber": 7
+  },
+  {
+   "raceId": 3477633381,
+   "raceNumber": 8
+  },
+  {
+   "raceId": 3477633388,
+   "raceNumber": 9
+  },
+  {
+   "raceId": 3477633395,
+   "raceNumber": 10
+  },
+  {
+   "raceId": 3477633402,
+   "raceNumber": 11
+  }
+ ],
+ "rules": {
+  "allowsCentsWagering": true,
+  "maximumCostAmount": 1000000,
+  "maximumStake": 1000000,
+  "minimumStake": 5
+ }
+}

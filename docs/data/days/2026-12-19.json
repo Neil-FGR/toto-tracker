@@ -354,9 +354,10 @@
       }
      ],
      "favourite": 1,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Alina Garde (SE)",
+     "winnerNo": 13,
+     "winnerOdds": 3.63,
+     "winnerCrowd": 0.239
     },
     {
      "race": 6,
@@ -772,9 +773,10 @@
       }
      ],
      "favourite": 8,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Tatu",
+     "winnerNo": 12,
+     "winnerOdds": 15.23,
+     "winnerCrowd": 0.057
     },
     {
      "race": 7,
@@ -1077,9 +1079,10 @@
       }
      ],
      "favourite": 2,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Mill Flash* (SE)",
+     "winnerNo": 2,
+     "winnerOdds": 3.37,
+     "winnerCrowd": 0.258
     },
     {
      "race": 8,
@@ -1338,9 +1341,10 @@
       }
      ],
      "favourite": 5,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Digital Last (SE)",
+     "winnerNo": 5,
+     "winnerOdds": 1.73,
+     "winnerCrowd": 0.503
     },
     {
      "race": 9,
@@ -1668,9 +1672,10 @@
       }
      ],
      "favourite": 1,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Jax Journey* (SE)",
+     "winnerNo": 1,
+     "winnerOdds": 1.9,
+     "winnerCrowd": 0.457
     },
     {
      "race": 10,
@@ -2064,9 +2069,10 @@
       }
      ],
      "favourite": 3,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Tekno Grand* (SE)",
+     "winnerNo": 1,
+     "winnerOdds": 11.11,
+     "winnerCrowd": 0.078
     },
     {
      "race": 11,
@@ -2369,21 +2375,22 @@
       }
      ],
      "favourite": 2,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Endurance Boy",
+     "winnerNo": 2,
+     "winnerOdds": 5.09,
+     "winnerCrowd": 0.171
     }
    ],
    "rows": 8,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 0.8,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 2,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 34631.23
   }
  ],
  "valueSingle": {
@@ -2396,14 +2403,15 @@
   "oddsMorning": 11.2,
   "stake": 1,
   "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "status": "lost",
+  "ret": 0
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 2 of 4; R5 went to #13 Alina Garde (SE), backed by 24% of the crowd (and 4 more misses).",
  "note": "Built from Veikkaus feed at T75 pool 228788335.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-19\n🎯 Toto75 – Kuopio (jackpot €27935.58): 8 rows × €0.10 = €0.80\nR5 14:45: #1 I.D.Ionnes (SE) (50%, crowd 29%)\nR6 15:07: #15 Miljoonasade (14%, crowd 4%) / #7 Wiiru (11%, crowd 1%)\nR7 15:29: #2 Mill Flash* (SE) (34%, crowd 22%)\nR8 15:51: #1 Ray Of Sunshine (30%, crowd 8%)\nR9 16:13: #5 Halley Wania (23%, crowd 30%) / #6 Zebulon (SE) (16%, crowd 7%)\nR10 16:33: #3 Pase Kevätön (21%, crowd 41%) / #13 Larkko (14%, crowd 3%)\nR11 16:53: #2 Endurance Boy (28%, crowd 27%)\n💎 Value single: R8 #1 Ray Of Sunshine – chance 30% vs crowd 8% (edge 3.81)",
-  "midday": "🕛 Midday check – 2026-12-19\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-19\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-19\n🎯 Toto75 – Kuopio: 2/7 races right – lost (cost €0.80)\nR5: ❌ won by #13 Alina Garde (SE) (3.63, crowd 24%)\nR6: ❌ won by #12 Tatu (15.23, crowd 6%)\nR7: ✅ won by #2 Mill Flash* (SE) (3.37, crowd 26%)\nR8: ❌ won by #5 Digital Last (SE) (1.73, crowd 50%)\nR9: ❌ won by #1 Jax Journey* (SE) (1.90, crowd 46%)\nR10: ❌ won by #1 Tekno Grand* (SE) (11.11, crowd 8%)\nR11: ✅ won by #2 Endurance Boy (5.09, crowd 17%)\n💎 Value single: #1 Ray Of Sunshine ❌ lost (€1)\nToday: -€0.80 (system)\nRunning – system: 0/3 games, 8/17 races right (expected 7.6), staked €5.20 → returned €0.00 (-100%)\nRunning – value singles: 0/2 won, staked €2.00 → returned €0.00 (-100%)\nValue picks: 1/10 won (expected 2.7)\nSingle picks held in 2 of 4; R5 went to #13 Alina Garde (SE), backed by 24% of the crowd (and 4 more misses)."
  }
 }
