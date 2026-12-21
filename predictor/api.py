@@ -243,6 +243,7 @@ def runners(src, race_id):
                 "result": _result_code(s),
                 "distance": pick(s, "distance", default=None),
                 "odds": odds_value(pick(s, "odds", "winOdds", default=None)),
+                "lane": pick(s, "startTrack", "lane", "post", default=None),
             })
         stats = pick(r, "stats", "statistics", default={}) or {}
         cy = pick(stats, "currentYear", "thisYear", default={}) or {}
