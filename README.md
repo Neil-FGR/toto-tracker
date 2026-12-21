@@ -1,6 +1,6 @@
 # Toto4 / Toto5 tracker – standalone version
 
-Theory-only trotting predictor. Every day it builds one small Veikkaus system (max €1): Toto4, else Toto5, or a Toto75 on jackpot Saturdays. It also tracks a notional €1 win bet on the best-value horse, settles results each evening, and adjusts its own weights after every 7 settled days.
+Theory-only trotting predictor. Every day it builds one small Veikkaus system (max €1.50, so up to 15 rows at 10c): Toto4, else Toto5, or a Toto75 on jackpot Saturdays. In the most open race it adds one outsider, but only when its chance looks bigger than the crowd thinks or it has hidden form (top driver, bad draw or break last time, one bad run hiding good form). It also tracks a notional €1 win bet on the best-value horse, settles results each evening, and adjusts its own weights after every 7 settled days.
 
 It runs free on GitHub: **GitHub Actions** runs the Python script on a schedule and **GitHub Pages** shows the tracker page. Nothing here needs Claude.
 
@@ -41,7 +41,7 @@ Without these, everything still runs. You just check the page instead.
 - `run.py` – entry point: `python run.py morning|midday|evening|probe [--date YYYY-MM-DD]`
 - `predictor/api.py` – reads the Veikkaus toto feed and saves every raw reply in `raw/`
 - `predictor/model.py` – factor scores (0–10), win chances, crowd share and value edge
-- `predictor/system.py` – builds the €1 system and picks the value single
+- `predictor/system.py` – builds the €1.50 system, adds the outsider and picks the value single
 - `predictor/steps.py` – the morning, midday and evening steps
 - `predictor/learn.py` – running totals and the every-7-days weight adjustment
 - `docs/index.html` – tracker page (installable web app via `manifest.webmanifest`, `sw.js`, `icons/`); `docs/data/` – model, days and stats (JSON)
@@ -51,5 +51,5 @@ Without these, everything still runs. You just check the page instead.
 
 - **The Veikkaus feed is unofficial and undocumented.** Field names are read defensively, but the first live runs may need a small fix. The raw replies in `raw/` show exactly what came back.
 - **Payout scale.** `model.json → rules.toto.payout_base_stake` assumes Veikkaus quotes payouts per €1 unless the feed says otherwise. Check the first winning payout against veikkaus.fi.
-- **Tips, trainer form and track conditions** aren't in the feed, so they're held neutral (5/10). Driver strength is used only if the feed provides driver stats.
+- **Tips, trainer form and track conditions** aren't in the feed, so they're held neutral (5/10). Driver strength is used only if the feed provides driver stats (the outsider rule reads the driver's career win share from the feed's driver-stats text).
 - **Data terms.** Before selling picks or this software, check the Veikkaus and Hippos terms for commercial use of their data.

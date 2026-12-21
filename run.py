@@ -1,6 +1,6 @@
 """Usage:  python run.py morning|midday|evening|probe [--date YYYY-MM-DD] [--fixture DIR]
 
-morning  – (re)settles yesterday if needed, builds today's €1 system + value single
+morning  – (re)settles yesterday if needed, builds today's €1.50 system (with outsider rule) + value single
 midday   – checks scratchings, refreshes crowd shares
 evening  – settles results, updates running totals, runs the learning step
 probe    – just downloads today's raw Veikkaus data into raw/<date>/ (for debugging)

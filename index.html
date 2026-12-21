@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toto tracker</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2f5d8a">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Toto">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mute:#6b6a65;--line:#e4e2db;--good:#1f7a4d;--bad:#b4402f;--acc:#2f5d8a;--chip:#eef2f6}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--card:#1e1e1c;--ink:#ecebe6;--mute:#9b9a93;--line:#33322e;--good:#5cc28d;--bad:#e5806f;--acc:#8db4dc;--chip:#25292e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0 0 2px}h2{font-size:16px;margin:28px 0 10px}
+.sub{color:var(--mute);font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.tile .k{font-size:12px;color:var(--mute)}.tile .v{font-size:22px;font-weight:650;margin-top:2px}.tile .s{font-size:12px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:10px}
+.leg{display:grid;grid-template-columns:54px 1fr;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+.leg:first-of-type{border-top:0}
+.r{font-weight:650}.t{font-size:12px;color:var(--mute)}
+.pk{display:inline-block;background:var(--chip);border-radius:6px;padding:2px 7px;margin:2px 4px 2px 0;font-size:13px}
+.pk.win{outline:2px solid var(--good)}
+.res{font-size:13px;margin-top:3px}.ok{color:var(--good)}.no{color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 6px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:500}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;background:var(--acc);border-radius:4px}
+.wrow{display:grid;grid-template-columns:90px 1fr 44px;gap:8px;align-items:center;font-size:13px;margin:4px 0}
+.log li{margin:4px 0;font-size:13px}.log .d{color:var(--mute)}
+select{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 6px}
+.scroll{overflow-x:auto}
+td:first-child{white-space:nowrap}
+@media (max-width:520px){.tile .v{font-size:18px}.tiles{grid-template-columns:1fr 1fr}}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Toto4 / Toto5 tracker</h1>
+<div class="sub">Theory only. One €1.50 system a day + a notional €1 value win bet. Updated automatically each morning, midday and evening.</div>
+<div class="tiles" id="tiles"></div>
+
+<h2>Day <select id="pickday"></select></h2>
+<div id="day"></div>
+
+<h2>History</h2>
+<div class="card scroll"><table id="hist"></table></div>
+
+<h2>Model <span class="sub" id="ver"></span></h2>
+<div class="card" id="weights"></div>
+<div class="card"><ul class="log" id="log" style="margin:0;padding-left:18px"></ul></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const eur=x=>x==null?'–':'€'+Number(x).toFixed(2);
+const pct=x=>x==null?'':Math.round(x*100)+'%';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+async function j(p){try{const r=await fetch(p+'?v='+Date.now());return r.ok?r.json():null}catch(e){return null}}
+
+(async()=>{
+  const [idx,model,stats]=await Promise.all([j('data/index.json'),j('data/model.json'),j('data/stats.json')]);
+  const dates=(idx?.days||[]).slice().reverse();
+  const days={};await Promise.all(dates.map(async d=>days[d]=await j('data/days/'+d+'.json')));
+  const s=stats||{};
+  const tiles=[
+    ['System',`${eur(s.staked)} → ${eur(s.returned)}`,s.staked?`${(s.roi>=0?'+':'')+Math.round(s.roi)}% · ${s.gamesWon||0}/${s.games||0} games won`:'no settled games yet'],
+    ['Races right',`${s.racesRight??0} / ${s.races??0}`,s.races?`expected ${Number(s.expected).toFixed(1)}`:''],
+    ['Value singles',`${eur(s.vsStaked)} → ${eur(s.vsReturned)}`,s.vsBets?`${(s.vsRoi>=0?'+':'')+Math.round(s.vsRoi)}% · ${s.vsWon}/${s.vsBets} won`:'none settled yet'],
+    ['Value picks',`${s.valueWon??0} / ${s.valuePicks??0}`,s.valuePicks?`expected ${Number(s.valueExpected).toFixed(1)}`:'']];
+  $('#tiles').innerHTML=tiles.map(t=>`<div class="tile"><div class="k">${t[0]}</div><div class="v">${t[1]}</div><div class="s">${t[2]}</div></div>`).join('');
+
+  $('#pickday').innerHTML=dates.map(d=>`<option>${d}</option>`).join('');
+  const show=d=>{
+    const day=days[d];if(!day){$('#day').innerHTML='';return}
+    let h='';
+    for(const g of day.toto||[]){
+      const st=g.status==='won'?`<span class="ok">won ${eur(g.ret)}</span>`:g.status==='lost'?`<span class="no">lost</span>${g.ret?` (consolation ${eur(g.ret)})`:''}`:g.status;
+      h+=`<div class="card"><b>${esc(g.game)} – ${esc(g.track)}</b> <span class="sub">${g.rows} rows × ${eur(g.stakePerRow)} = ${eur(g.cost)} · ${st}${g.legsCorrect!=null?` · ${g.legsCorrect}/${g.legs.length} right`:''}</span>`;
+      for(const l of g.legs){
+        const picks=l.picks.map(p=>`<span class="pk ${p.no===l.winnerNo?'win':''}" title="${esc(p.why||'')}">${p.outsider?'🐴 ':''}#${p.no} ${esc(p.horse)} · ${pct(p.prob)}${p.crowd!=null?' / crowd '+pct(p.crowd):''}</span>`).join('');
+        const ok=l.winnerNo!=null&&l.picks.some(p=>p.no===l.winnerNo);
+        const res=l.winnerNo!=null?`<div class="res ${ok?'ok':'no'}">${ok?'✓':'✗'} won by #${l.winnerNo} ${esc(l.winner)}${l.winnerOdds?' ('+Number(l.winnerOdds).toFixed(2)+')':''}</div>`:'';
+        h+=`<div class="leg"><div><div class="r">R${l.race}</div><div class="t">${esc(l.time||'')}</div></div><div>${picks}${res}</div></div>`;
+      }
+      if(g.poolPer1!=null&&g.accaPer1!=null)h+=`<div class="note">€1 pool row paid ${eur(g.poolPer1)} · €1 fixed-odds accumulator on the same winners ≈ ${eur(g.accaPer1)}</div>`;
+      h+='</div>';
+    }
+    const v=day.valueSingle;
+    if(v)h+=`<div class="card">💎 Value single: R${v.race} #${v.no} ${esc(v.horse)} · chance ${pct(v.prob)}${v.crowd!=null?' vs crowd '+pct(v.crowd):''} · ${v.status==='won'?`<span class="ok">won at ${v.oddsFinal} → ${eur(v.ret)}</span>`:v.status==='lost'?'<span class="no">lost</span>':esc(v.status)}</div>`;
+    const notes=[day.review,day.midday&&('Midday: '+day.midday),day.note].filter(Boolean);
+    if(notes.length)h+=`<div class="card">${notes.map(n=>`<div class="note" style="margin:2px 0">${esc(n)}</div>`).join('')}</div>`;
+    $('#day').innerHTML=h||'<div class="card sub">No game this day.</div>';
+  };
+  $('#pickday').onchange=e=>show(e.target.value);show(dates[0]);
+
+  const rows=dates.map(d=>{const day=days[d]||{},g=(day.toto||[])[0],v=day.valueSingle;
+    if(!g)return `<tr><td>${d}</td><td colspan="6" class="sub">${esc((day.note||'no game').length>70?(day.note||'').slice(0,68)+'…':(day.note||'no game'))}</td></tr>`;
+    return `<tr><td>${d}</td><td>${esc(g.game)} ${esc(g.track)}</td><td class="n">${g.legsCorrect??'–'}/${g.legs.length}</td><td class="n">${eur(g.cost)}</td><td class="n">${g.ret!=null?eur(g.ret):'–'}</td><td class="n">${g.poolPer1!=null?eur(g.poolPer1):'–'} / ${g.accaPer1!=null?eur(g.accaPer1):'–'}</td><td>${v?(v.status==='won'?'<span class="ok">'+eur(v.ret)+'</span>':v.status==='lost'?'<span class="no">✗</span>':v.status):''}</td></tr>`});
+  $('#hist').innerHTML='<tr><th>Date</th><th>Game</th><th class="n">Right</th><th class="n">Cost</th><th class="n">Return</th><th class="n">€1 pool / acca</th><th>Value</th></tr>'+rows.join('');
+
+  if(model){
+    $('#ver').textContent='v'+model.version;
+    const w=Object.entries(model.weights).sort((a,b)=>b[1]-a[1]),mx=w[0][1];
+    $('#weights').innerHTML=w.map(([k,v])=>`<div class="wrow"><span>${k}</span><div class="bar" style="width:${v/mx*100}%"></div><span class="sub">${Math.round(v*100)}%</span></div>`).join('');
+    $('#log').innerHTML=(model.changelog||[]).slice().reverse().map(c=>`<li><span class="d">${c.date}</span> – ${esc(c.change)}</li>`).join('');
+  }
+})();
+</script>
+</body>
+</html>
