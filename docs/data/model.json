@@ -46,7 +46,7 @@
  "rules": {
   "adjust_every_n_settled_days": 7,
   "avoid_breakers": "skip a horse that broke stride (laukka/hylätty) in 2 of its last 4 starts",
-  "daily_budget": 1,
+  "daily_budget": 1.5,
   "focus": "Toto4 and Toto5 on weekdays; Toto75 instead on Saturdays with a jackpot; never more than €1 a day",
   "max_weight_step": 0.02,
   "min_prob": 0.3,
