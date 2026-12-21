@@ -244,9 +244,10 @@
       }
      ],
      "favourite": 2,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Kapa o Pango (FR)",
+     "winnerNo": 4,
+     "winnerOdds": 4.3,
+     "winnerCrowd": 0.202
     },
     {
      "race": 5,
@@ -533,9 +534,10 @@
       }
      ],
      "favourite": 8,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Crazy Good I.D. (SE)",
+     "winnerNo": 7,
+     "winnerOdds": 5.56,
+     "winnerCrowd": 0.156
     },
     {
      "race": 6,
@@ -866,9 +868,10 @@
       }
      ],
      "favourite": 6,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Ewe's Wincent",
+     "winnerNo": 3,
+     "winnerOdds": 13.57,
+     "winnerCrowd": 0.064
     },
     {
      "race": 7,
@@ -1105,21 +1108,22 @@
       }
      ],
      "favourite": 3,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Ramiro Bo (SE)",
+     "winnerNo": 2,
+     "winnerOdds": 5.6,
+     "winnerCrowd": 0.155
     }
    ],
    "rows": 9,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 0.9,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 2,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 1816.82
   }
  ],
  "valueSingle": {
@@ -1131,15 +1135,16 @@
   "edge": 1.52,
   "oddsMorning": 5.56,
   "stake": 1,
-  "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "oddsFinal": 5.56,
+  "status": "won",
+  "ret": 5.56
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 0 of 2; R4 went to #4 Kapa o Pango (FR), backed by 20% of the crowd (and 1 more miss).",
  "note": "Built from Veikkaus feed at T4 pool 228797960.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-20\n🎯 Toto4 – Kaustinen: 9 rows × €0.10 = €0.90\nR4 14:10: #2 Gambler Evo (54%, crowd 45%)\nR5 14:30: #7 Crazy Good I.D. (SE) (24%, crowd 16%) / #6 With A Little Love (15%, crowd 14%) / #2 Little Tobin (16%, crowd 20%)\nR6 14:50: #6 Monster Mile Sisu (SE) (25%, crowd 50%) / #3 Ewe's Wincent (13%, crowd 6%) / #8 Mango Breezer (16%, crowd 15%)\nR7 15:05: #3 Victory S (SE) (39%, crowd 28%)\n💎 Value single: R5 #7 Crazy Good I.D. (SE) – chance 24% vs crowd 16% (edge 1.52)",
-  "midday": "🕛 Midday check – 2026-12-20\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-20\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-20\n🎯 Toto4 – Kaustinen: 2/4 races right – lost (cost €0.90)\nR4: ❌ won by #4 Kapa o Pango (FR) (4.30, crowd 20%)\nR5: ✅ won by #7 Crazy Good I.D. (SE) (5.56, crowd 16%)\nR6: ✅ won by #3 Ewe's Wincent (13.57, crowd 6%)\nR7: ❌ won by #2 Ramiro Bo (SE) (5.60, crowd 16%)\n💎 Value single: #7 Crazy Good I.D. (SE) ✅ won at 5.56 → €5.56\nToday: -€0.90 (system)\nRunning – system: 0/4 games, 10/21 races right (expected 9.6), staked €6.10 → returned €0.00 (-100%)\nRunning – value singles: 1/3 won, staked €3.00 → returned €5.56 (+85%)\nValue picks: 3/13 won (expected 3.4)\nSingle picks held in 0 of 2; R4 went to #4 Kapa o Pango (FR), backed by 20% of the crowd (and 1 more miss)."
  }
 }
