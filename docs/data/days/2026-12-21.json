@@ -297,9 +297,10 @@
       }
      ],
      "favourite": 9,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Brutal Match",
+     "winnerNo": 3,
+     "winnerOdds": 8.9,
+     "winnerCrowd": 0.098
     },
     {
      "race": 7,
@@ -773,9 +774,10 @@
       }
      ],
      "favourite": 15,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Midas",
+     "winnerNo": 14,
+     "winnerOdds": 10.9,
+     "winnerCrowd": 0.08
     },
     {
      "race": 8,
@@ -1035,9 +1037,10 @@
       }
      ],
      "favourite": 12,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Royal Luca",
+     "winnerNo": 12,
+     "winnerOdds": 2.84,
+     "winnerCrowd": 0.306
     },
     {
      "race": 9,
@@ -1297,21 +1300,22 @@
       }
      ],
      "favourite": 6,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Hall of Hearts (SE)",
+     "winnerNo": 1,
+     "winnerOdds": 8.49,
+     "winnerCrowd": 0.102
     }
    ],
    "rows": 15,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 1.5,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 1,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 2339.07
   }
  ],
  "valueSingle": {
@@ -1324,14 +1328,15 @@
   "oddsMorning": 27.91,
   "stake": 1,
   "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "status": "lost",
+  "ret": 0
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 1 of 2; R6 went to #3 Brutal Match, backed by 10% of the crowd (and 2 more misses); Outsider #7 in R6 lost.",
  "note": "Built from Veikkaus feed at T4 pool 228793039.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-21\n🎯 Toto4 – Jokimaa: 15 rows × €0.10 = €1.50\nR6 19:55: #9 Birchwood Beast (25%, crowd 35%) / #5 Grainfield Cannon (22%, crowd 3%) / 🐴 #7 Maleficent River (SE) (6%, crowd 3%)\n   🐴 outsider #7: chance above crowd's (edge 1.86); top driver (15% wins)\nR7 20:15: #5 Oiva Veikko (26%, crowd 18%) / #10 Riksun Ukaasi (7%, crowd 2%) / #6 Lemmen Sisu (9%, crowd 6%) / #8 Novan Varjolilja (8%, crowd 11%) / #9 Vahvistus (7%, crowd 10%)\nR8 20:30: #12 Royal Luca (43%, crowd 27%)\nR9 20:45: #6 Winona (SE) (42%, crowd 32%)\n💎 Value single: R6 #5 Grainfield Cannon – chance 22% vs crowd 3% (edge 7.0)",
-  "midday": "🕛 Midday check – 2026-12-21\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-21\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-21\n🎯 Toto4 – Jokimaa: 1/4 races right – lost (cost €1.50)\nR6: ❌ won by #3 Brutal Match (8.90, crowd 10%)\nR7: ❌ won by #14 Midas (10.90, crowd 8%)\nR8: ✅ won by #12 Royal Luca (2.84, crowd 31%)\nR9: ❌ won by #1 Hall of Hearts (SE) (8.49, crowd 10%)\n💎 Value single: #5 Grainfield Cannon ❌ lost (€1)\nToday: -€1.50 (system)\nRunning – system: 0/5 games, 11/25 races right (expected 11.6), staked €7.60 → returned €0.00 (-100%)\nRunning – value singles: 1/4 won, staked €4.00 → returned €5.56 (+39%)\nValue picks: 4/20 won (expected 5.0)\nSingle picks held in 1 of 2; R6 went to #3 Brutal Match, backed by 10% of the crowd (and 2 more misses); Outsider #7 in R6 lost."
  }
 }

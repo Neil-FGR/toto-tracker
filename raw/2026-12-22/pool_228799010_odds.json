@@ -1,0 +1,52 @@
+{
+ "poolId": 228799010,
+ "poolType": "VOI",
+ "netSales": 21700,
+ "netPool": 18879,
+ "updatedString": "2026-12-22T16:57:23",
+ "updated": 1797951443737,
+ "odds": [
+  {
+   "runnerNumber": 1,
+   "probable": 377,
+   "amount": 5000,
+   "t5percent": 3114
+  },
+  {
+   "runnerNumber": 2,
+   "probable": 1887,
+   "amount": 1000,
+   "t5percent": 950
+  },
+  {
+   "runnerNumber": 3,
+   "probable": 2097,
+   "amount": 900,
+   "t5percent": 388
+  },
+  {
+   "runnerNumber": 4,
+   "probable": 2697,
+   "amount": 700,
+   "t5percent": 174
+  },
+  {
+   "runnerNumber": 5,
+   "probable": 290,
+   "amount": 6500,
+   "t5percent": 2655
+  },
+  {
+   "runnerNumber": 6,
+   "probable": 273,
+   "amount": 6900,
+   "t5percent": 2633
+  },
+  {
+   "runnerNumber": 7,
+   "probable": 2697,
+   "amount": 700,
+   "t5percent": 85
+  }
+ ]
+}
