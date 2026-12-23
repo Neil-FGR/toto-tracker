@@ -223,9 +223,10 @@
       }
      ],
      "favourite": 3,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Tuhti-Patruuna",
+     "winnerNo": 3,
+     "winnerOdds": 1.96,
+     "winnerCrowd": 0.443
     },
     {
      "race": 5,
@@ -445,9 +446,10 @@
       }
      ],
      "favourite": 6,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Benzema",
+     "winnerNo": 1,
+     "winnerOdds": 3.15,
+     "winnerCrowd": 0.276
     },
     {
      "race": 6,
@@ -715,9 +717,10 @@
       }
      ],
      "favourite": 4,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Stonecapes Unity",
+     "winnerNo": 1,
+     "winnerOdds": 10.86,
+     "winnerCrowd": 0.08
     },
     {
      "race": 7,
@@ -1025,9 +1028,10 @@
       }
      ],
      "favourite": 5,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Just Like Fire",
+     "winnerNo": 5,
+     "winnerOdds": 1.74,
+     "winnerCrowd": 0.499
     },
     {
      "race": 8,
@@ -1287,21 +1291,22 @@
       }
      ],
      "favourite": 6,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "The Big Hope (SE)",
+     "winnerNo": 6,
+     "winnerOdds": 3.43,
+     "winnerCrowd": 0.253
     }
    ],
    "rows": 12,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 1.2,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 3,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 400.17
   }
  ],
  "valueSingle": {
@@ -1314,14 +1319,15 @@
   "oddsMorning": 20.97,
   "stake": 1,
   "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "status": "lost",
+  "ret": 0
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 2 of 2; R5 went to #1 Benzema, backed by 28% of the crowd (and 1 more miss); Outsider #7 in R6 lost.",
  "note": "Built from Veikkaus feed at T5 pool 228798632.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-22\n🎯 Toto5 – Jyväskylä: 12 rows × €0.10 = €1.20\nR4 19:10: #3 Tuhti-Patruuna (73%, crowd 52%)\nR5 19:30: #6 Ready To Race (43%, crowd 32%) / #3 Tootsie Lane (SE) (23%, crowd 4%)\nR6 19:50: #3 Francoise S.H. (SE) (40%, crowd 19%) / #4 Royal Eagle (21%, crowd 23%) / 🐴 #7 Beaver Creek (SE) (5%, crowd 4%)\n   🐴 outsider #7: chance above crowd's (edge 1.21); bad draw last time (post 9)\nR7 20:05: #5 Just Like Fire (42%, crowd 37%) / #10 Wise Fund (20%, crowd 8%)\nR8 20:20: #6 The Big Hope (SE) (45%, crowd 21%)\n💎 Value single: R5 #3 Tootsie Lane (SE) – chance 23% vs crowd 4% (edge 5.5)",
-  "midday": "🕛 Midday check – 2026-12-22\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-22\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-22\n🎯 Toto5 – Jyväskylä: 3/5 races right – lost (cost €1.20)\nR4: ✅ won by #3 Tuhti-Patruuna (1.96, crowd 44%)\nR5: ❌ won by #1 Benzema (3.15, crowd 28%)\nR6: ❌ won by #1 Stonecapes Unity (10.86, crowd 8%)\nR7: ✅ won by #5 Just Like Fire (1.74, crowd 50%)\nR8: ✅ won by #6 The Big Hope (SE) (3.43, crowd 25%)\n💎 Value single: #3 Tootsie Lane (SE) ❌ lost (€1)\nToday: -€1.20 (system)\nRunning – system: 0/6 games, 14/30 races right (expected 14.7), staked €8.80 → returned €0.00 (-100%)\nRunning – value singles: 1/5 won, staked €5.00 → returned €5.56 (+11%)\nValue picks: 6/26 won (expected 7.4)\nSingle picks held in 2 of 2; R5 went to #1 Benzema, backed by 28% of the crowd (and 1 more miss); Outsider #7 in R6 lost."
  }
 }
