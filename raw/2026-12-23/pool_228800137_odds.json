@@ -1,66 +1,66 @@
 {
  "poolId": 228800137,
  "poolType": "VOI",
- "netSales": 17115,
- "netPool": 14889,
- "updatedString": "2026-12-23T16:51:42",
- "updated": 1798037502180,
+ "netSales": 97128,
+ "netPool": 84500,
+ "updatedString": "2026-12-23T20:40:40",
+ "updated": 1798051240432,
  "odds": [
   {
    "runnerNumber": 1,
-   "probable": 2977,
-   "amount": 500,
-   "t4percent": 63,
-   "t75percent": 44
+   "probable": 6475,
+   "amount": 1305,
+   "t4percent": 62,
+   "t75percent": 40
   },
   {
    "runnerNumber": 2,
-   "probable": 1240,
-   "amount": 1200,
-   "t4percent": 589,
-   "t75percent": 336
+   "probable": 1903,
+   "amount": 4440,
+   "t4percent": 569,
+   "t75percent": 338
   },
   {
    "runnerNumber": 3,
-   "probable": 827,
-   "amount": 1800,
-   "t4percent": 1654,
-   "t75percent": 1795
+   "probable": 422,
+   "amount": 19980,
+   "t4percent": 2112,
+   "t75percent": 1979
   },
   {
    "runnerNumber": 4,
-   "probable": 930,
-   "amount": 1600,
-   "t4percent": 1181,
-   "t75percent": 875
+   "probable": 808,
+   "amount": 10450,
+   "t4percent": 1159,
+   "t75percent": 878
   },
   {
    "runnerNumber": 5,
-   "probable": 1861,
-   "amount": 800,
-   "t4percent": 269,
-   "t75percent": 122
+   "probable": 5281,
+   "amount": 1600,
+   "t4percent": 182,
+   "t75percent": 98
   },
   {
    "runnerNumber": 6,
-   "probable": 7444,
-   "amount": 200,
-   "t4percent": 100,
-   "t75percent": 89
+   "probable": 6035,
+   "amount": 1400,
+   "t4percent": 96,
+   "t75percent": 88
   },
   {
    "runnerNumber": 7,
-   "probable": 992,
-   "amount": 1500,
-   "t4percent": 475,
-   "t75percent": 257
+   "probable": 1673,
+   "amount": 5050,
+   "t4percent": 434,
+   "t75percent": 258
   },
   {
    "runnerNumber": 8,
-   "probable": 738,
-   "amount": 2015,
-   "t4percent": 723,
-   "t75percent": 622
+   "probable": 1199,
+   "amount": 7045,
+   "t4percent": 740,
+   "t75percent": 673
   },
   {
    "runnerNumber": 9,
@@ -71,24 +71,24 @@
   },
   {
    "runnerNumber": 10,
-   "probable": 402,
-   "amount": 3700,
-   "t4percent": 2555,
-   "t75percent": 3008
+   "probable": 300,
+   "amount": 28080,
+   "t4percent": 2415,
+   "t75percent": 2944
   },
   {
    "runnerNumber": 11,
-   "probable": 551,
-   "amount": 2700,
-   "t4percent": 2366,
-   "t75percent": 2831
+   "probable": 525,
+   "amount": 16078,
+   "t4percent": 2196,
+   "t75percent": 2684
   },
   {
    "runnerNumber": 12,
-   "probable": 1353,
-   "amount": 1100,
-   "t4percent": 24,
-   "t75percent": 21
+   "probable": 4970,
+   "amount": 1700,
+   "t4percent": 35,
+   "t75percent": 20
   }
  ]
 }

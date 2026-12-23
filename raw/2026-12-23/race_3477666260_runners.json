@@ -3,11 +3,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 263
+     "percentage": 160
     },
     "DUO": {
-     "firstRace": 51,
-     "secondRace": 317
+     "firstRace": 124,
+     "secondRace": 129
     }
    },
    "birthDate": "2019-01-01",
@@ -263,7 +263,7 @@
    "runnerId": 1062446436,
    "scratched": false,
    "sire": "Nothing But Class* (US)",
-   "specialCart": "UNKNOWN",
+   "specialCart": "YES",
    "startNumber": 1,
    "startTrack": 1,
    "stats": {
@@ -310,11 +310,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 826
+     "percentage": 692
     },
     "DUO": {
-     "firstRace": 523,
-     "secondRace": 116
+     "firstRace": 629,
+     "secondRace": 67
     }
    },
    "birthDate": "2022-01-01",
@@ -621,11 +621,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1538
+     "percentage": 1944
     },
     "DUO": {
-     "firstRace": 1604,
-     "secondRace": 141
+     "firstRace": 2560,
+     "secondRace": 94
     }
    },
    "birthDate": "2020-01-01",
@@ -931,11 +931,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1327
+     "percentage": 1156
     },
     "DUO": {
-     "firstRace": 963,
-     "secondRace": 458
+     "firstRace": 1378,
+     "secondRace": 688
     }
    },
    "birthDate": "2021-01-01",
@@ -1241,11 +1241,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 275
+     "percentage": 212
     },
     "DUO": {
-     "firstRace": 217,
-     "secondRace": 191
+     "firstRace": 169,
+     "secondRace": 87
     }
    },
    "birthDate": "2019-01-01",
@@ -1550,11 +1550,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 308
+     "percentage": 216
     },
     "DUO": {
-     "firstRace": 184,
-     "secondRace": 5573
+     "firstRace": 176,
+     "secondRace": 5646
     }
    },
    "birthDate": "2022-01-01",
@@ -1860,11 +1860,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 448
+     "percentage": 431
     },
     "DUO": {
-     "firstRace": 483,
-     "secondRace": 664
+     "firstRace": 666,
+     "secondRace": 611
     }
    },
    "birthDate": "2021-01-01",
@@ -2169,11 +2169,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 717
+     "percentage": 887
     },
     "DUO": {
-     "firstRace": 656,
-     "secondRace": 8
+     "firstRace": 982,
+     "secondRace": 3
     }
    },
    "birthDate": "2021-01-01",
@@ -2479,11 +2479,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 244
+     "percentage": 34
     },
     "DUO": {
-     "firstRace": 66,
-     "secondRace": 257
+     "firstRace": 28,
+     "secondRace": 206
     }
    },
    "birthDate": "2023-01-01",
@@ -2783,11 +2783,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 2159
+     "percentage": 2269
     },
     "DUO": {
-     "firstRace": 2875,
-     "secondRace": 458
+     "firstRace": 3193,
+     "secondRace": 416
     }
    },
    "birthDate": "2022-01-01",
@@ -3092,11 +3092,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1804
+     "percentage": 1902
     },
     "DUO": {
-     "firstRace": 2350,
-     "secondRace": 91
+     "firstRace": 35,
+     "secondRace": 77
     }
    },
    "birthDate": "2022-01-01",
@@ -3402,11 +3402,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 93
+     "percentage": 101
     },
     "DUO": {
-     "firstRace": 33,
-     "secondRace": 26
+     "firstRace": 72,
+     "secondRace": 50
     }
    },
    "birthDate": "2023-01-01",
