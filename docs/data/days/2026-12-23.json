@@ -297,9 +297,10 @@
       }
      ],
      "favourite": 6,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Madrero",
+     "winnerNo": 1,
+     "winnerOdds": 3.28,
+     "winnerCrowd": 0.265
     },
     {
      "race": 7,
@@ -581,9 +582,10 @@
       }
      ],
      "favourite": 1,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Pase Kevätön",
+     "winnerNo": 1,
+     "winnerOdds": 1.46,
+     "winnerCrowd": 0.595
     },
     {
      "race": 8,
@@ -891,9 +893,10 @@
       }
      ],
      "favourite": 10,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Real Rocketman",
+     "winnerNo": 11,
+     "winnerOdds": 5.25,
+     "winnerCrowd": 0.165
     },
     {
      "race": 9,
@@ -1201,21 +1204,22 @@
       }
      ],
      "favourite": 6,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Fly By Me",
+     "winnerNo": 14,
+     "winnerOdds": 4.23,
+     "winnerCrowd": 0.206
     }
    ],
    "rows": 12,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 1.2,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "nodata",
+   "legsCorrect": 4,
    "payout": null,
    "ret": null,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 106.35
   }
  ],
  "valueSingle": {
@@ -1228,14 +1232,15 @@
   "oddsMorning": 8.27,
   "stake": 1,
   "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "status": "lost",
+  "ret": 0
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
  "review": "",
  "note": "Built from Veikkaus feed at T4 pool 228800116.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-23\n🎯 Toto4 – Teivo: 12 rows × €0.10 = €1.20\nR6 20:00: #6 Ken's Carlos (24%, crowd 38%) / #1 Madrero (22%, crowd 16%) / 🐴 #2 I Love You Sisu* (SE) (7%, crowd 2%)\n   🐴 outsider #2: chance above crowd's (edge 3.03)\nR7 20:20: #1 Pase Kevätön (49%, crowd 36%)\nR8 20:40: #3 Lady Godiva (24%, crowd 10%) / #11 Real Rocketman (20%, crowd 16%)\nR9 20:55: #6 Amazing Player (32%, crowd 51%) / #14 Fly By Me (22%, crowd 12%)\n💎 Value single: R8 #3 Lady Godiva – chance 24% vs crowd 10% (edge 2.28)",
-  "midday": "🕛 Midday check – 2026-12-23\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-23\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "Results not in the feed yet – the morning run retries."
  }
 }
