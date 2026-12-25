@@ -998,7 +998,7 @@
        "prob": 0.258,
        "crowd": 0.278,
        "crowdEst": true,
-       "edge": 0.93,
+       "edge": 1.03,
        "odds": 3.05,
        "why": "backed by the crowd, no recent breaks, long break, 3 wins in 10 this year",
        "factors": {
@@ -1024,7 +1024,7 @@
        "prob": 0.224,
        "crowd": 0.255,
        "crowdEst": true,
-       "edge": 0.88,
+       "edge": 0.81,
        "odds": 3.33,
        "why": "backed by the crowd, wins often, long break, 7 wins in 17 this year",
        "factors": {
@@ -1048,9 +1048,9 @@
       {
        "no": 7,
        "horse": "Sir Håleryd* (SE)",
-       "prob": 0.258,
+       "prob": 0.287,
        "crowd": 0.278,
-       "edge": 0.93,
+       "edge": 1.03,
        "odds": 3.05,
        "factors": {
         "form": 3.0,
@@ -1058,7 +1058,7 @@
         "winrate": 7.1,
         "driver": 5.0,
         "trainer": 5.0,
-        "post": 4.0,
+        "post": 6.0,
         "market": 10.0,
         "freshness": 2.0,
         "shoes": 5.0,
@@ -1070,9 +1070,9 @@
       {
        "no": 9,
        "horse": "Pearl Hazelaar* (NL)",
-       "prob": 0.224,
+       "prob": 0.207,
        "crowd": 0.255,
-       "edge": 0.88,
+       "edge": 0.81,
        "odds": 3.33,
        "factors": {
         "form": 4.6,
@@ -1092,9 +1092,9 @@
       {
        "no": 1,
        "horse": "Hey There Delilah* (SE)",
-       "prob": 0.173,
+       "prob": 0.16,
        "crowd": 0.056,
-       "edge": 3.07,
+       "edge": 2.83,
        "odds": 15.02,
        "factors": {
         "form": 3.7,
@@ -1114,9 +1114,9 @@
       {
        "no": 3,
        "horse": "Biondi Bishop* (SE)",
-       "prob": 0.093,
+       "prob": 0.086,
        "crowd": 0.046,
-       "edge": 2.05,
+       "edge": 1.89,
        "odds": 18.64,
        "factors": {
         "form": 4.6,
@@ -1134,11 +1134,55 @@
        }
       },
       {
+       "no": 8,
+       "horse": "Grace Kelly* (SE)",
+       "prob": 0.07,
+       "crowd": 0.165,
+       "edge": 0.42,
+       "odds": 5.13,
+       "factors": {
+        "form": 2.7,
+        "breaks": 6.0,
+        "winrate": 1.7,
+        "driver": 5.0,
+        "trainer": 5.0,
+        "post": 6.0,
+        "market": 5.9,
+        "freshness": 2.0,
+        "shoes": 5.0,
+        "distance": 3.3,
+        "conditions": 5.0,
+        "tips": 5.0
+       }
+      },
+      {
+       "no": 4,
+       "horse": "Federer Broline* (SE)",
+       "prob": 0.069,
+       "crowd": 0.072,
+       "edge": 0.95,
+       "odds": 11.73,
+       "factors": {
+        "form": 2.9,
+        "breaks": 6.0,
+        "winrate": 2.6,
+        "driver": 5.0,
+        "trainer": 5.0,
+        "post": 9.0,
+        "market": 2.6,
+        "freshness": 2.0,
+        "shoes": 5.0,
+        "distance": 4.2,
+        "conditions": 5.0,
+        "tips": 5.0
+       }
+      },
+      {
        "no": 6,
        "horse": "Ethel Face* (SE)",
-       "prob": 0.072,
+       "prob": 0.066,
        "crowd": 0.058,
-       "edge": 1.24,
+       "edge": 1.14,
        "odds": 14.61,
        "factors": {
         "form": 2.6,
@@ -1156,55 +1200,11 @@
        }
       },
       {
-       "no": 8,
-       "horse": "Grace Kelly* (SE)",
-       "prob": 0.063,
-       "crowd": 0.165,
-       "edge": 0.38,
-       "odds": 5.13,
-       "factors": {
-        "form": 2.7,
-        "breaks": 6.0,
-        "winrate": 1.7,
-        "driver": 5.0,
-        "trainer": 5.0,
-        "post": 4.0,
-        "market": 5.9,
-        "freshness": 2.0,
-        "shoes": 5.0,
-        "distance": 3.3,
-        "conditions": 5.0,
-        "tips": 5.0
-       }
-      },
-      {
-       "no": 4,
-       "horse": "Federer Broline* (SE)",
-       "prob": 0.056,
-       "crowd": 0.072,
-       "edge": 0.78,
-       "odds": 11.73,
-       "factors": {
-        "form": 2.9,
-        "breaks": 6.0,
-        "winrate": 2.6,
-        "driver": 5.0,
-        "trainer": 5.0,
-        "post": 6.0,
-        "market": 2.6,
-        "freshness": 2.0,
-        "shoes": 5.0,
-        "distance": 4.2,
-        "conditions": 5.0,
-        "tips": 5.0
-       }
-      },
-      {
        "no": 11,
        "horse": "Flat Tire Grue* (SE)",
-       "prob": 0.029,
+       "prob": 0.027,
        "crowd": 0.025,
-       "edge": 1.16,
+       "edge": 1.06,
        "odds": 33.43,
        "factors": {
         "form": 1.5,
@@ -1224,9 +1224,9 @@
       {
        "no": 12,
        "horse": "Agarita* (SE)",
-       "prob": 0.017,
+       "prob": 0.016,
        "crowd": 0.015,
-       "edge": 1.16,
+       "edge": 1.07,
        "odds": 57.3,
        "factors": {
         "form": 0.5,
@@ -1246,9 +1246,9 @@
       {
        "no": 10,
        "horse": "Gordon Kronos* (SE)",
-       "prob": 0.013,
+       "prob": 0.012,
        "crowd": 0.029,
-       "edge": 0.44,
+       "edge": 0.41,
        "odds": 29.12,
        "factors": {
         "form": 0.5,
@@ -1297,10 +1297,11 @@
   "status": "pending",
   "ret": null
  },
- "midday": "",
+ "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
  "review": "",
  "note": "Built from Veikkaus feed at T4 pool 228812016.",
  "messages": {
-  "morning": "🌅 Picks – 2026-12-25\n🎯 Toto4 – Umåker: 12 rows × €0.10 = €1.20\nR1 14:32: #3 Scotch Bonnet* (SE) (22%, crowd 31%) / #12 King of Dreams* (SE) (21%, crowd 38%) / 🐴 #2 Mill Eragon* (SE) (7%, crowd 2%)\n   🐴 outsider #2: chance above crowd's (edge 3.66)\nR2 14:55: #9 Pyret* (SE) (44%, crowd 47%)\nR3 15:14: #3 Macao de Busset* (FR) (38%, crowd 16%) / #1 Glenkinchie Grue* (SE) (24%, crowd 29%)\nR4 15:36: #7 Sir Håleryd* (SE) (26%, crowd 28%) / #9 Pearl Hazelaar* (NL) (22%, crowd 26%)\n💎 Value single: R3 #3 Macao de Busset* (FR) – chance 38% vs crowd 16% (edge 2.34)"
+  "morning": "🌅 Picks – 2026-12-25\n🎯 Toto4 – Umåker: 12 rows × €0.10 = €1.20\nR1 14:32: #3 Scotch Bonnet* (SE) (22%, crowd 31%) / #12 King of Dreams* (SE) (21%, crowd 38%) / 🐴 #2 Mill Eragon* (SE) (7%, crowd 2%)\n   🐴 outsider #2: chance above crowd's (edge 3.66)\nR2 14:55: #9 Pyret* (SE) (44%, crowd 47%)\nR3 15:14: #3 Macao de Busset* (FR) (38%, crowd 16%) / #1 Glenkinchie Grue* (SE) (24%, crowd 29%)\nR4 15:36: #7 Sir Håleryd* (SE) (26%, crowd 28%) / #9 Pearl Hazelaar* (NL) (22%, crowd 26%)\n💎 Value single: R3 #3 Macao de Busset* (FR) – chance 38% vs crowd 16% (edge 2.34)",
+  "midday": "🕛 Midday check – 2026-12-25\nNo changes – no scratchings among our picks; crowd shares refreshed."
  }
 }

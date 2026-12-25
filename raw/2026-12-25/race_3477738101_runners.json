@@ -535,7 +535,7 @@
    "specialCart": "NO",
    "startNumber": 3,
    "startPoints": 1085,
-   "startTrack": 3,
+   "startTrack": 2,
    "stats": {
     "currentYear": {
      "places": 6,
@@ -724,7 +724,7 @@
    "specialCart": "NO",
    "startNumber": 4,
    "startPoints": 1155,
-   "startTrack": 4,
+   "startTrack": 3,
    "stats": {
     "currentYear": {
      "places": 6,
@@ -1103,7 +1103,7 @@
    "specialCart": "NO",
    "startNumber": 6,
    "startPoints": 1004,
-   "startTrack": 6,
+   "startTrack": 4,
    "stats": {
     "currentYear": {
      "places": 2,
@@ -1294,7 +1294,7 @@
    "specialCart": "NO",
    "startNumber": 7,
    "startPoints": 1230,
-   "startTrack": 7,
+   "startTrack": 5,
    "stats": {
     "currentYear": {
      "places": 4,
@@ -1485,7 +1485,7 @@
    "specialCart": "YES",
    "startNumber": 8,
    "startPoints": 720,
-   "startTrack": 8,
+   "startTrack": 6,
    "stats": {
     "currentYear": {
      "places": 9,
