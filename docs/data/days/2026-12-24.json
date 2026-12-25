@@ -311,9 +311,10 @@
       }
      ],
      "favourite": 3,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Tesoro Unico* (SE)",
+     "winnerNo": 3,
+     "winnerOdds": 2.88,
+     "winnerCrowd": 0.295
     },
     {
      "race": 4,
@@ -669,9 +670,10 @@
       }
      ],
      "favourite": 8,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Philippe Pheloppe* (SE)",
+     "winnerNo": 9,
+     "winnerOdds": 6.27,
+     "winnerCrowd": 0.135
     },
     {
      "race": 5,
@@ -957,9 +959,10 @@
       }
      ],
      "favourite": 7,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Global Game* (SE)",
+     "winnerNo": 7,
+     "winnerOdds": 1.82,
+     "winnerCrowd": 0.465
     },
     {
      "race": 6,
@@ -1289,21 +1292,22 @@
       }
      ],
      "favourite": 7,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Beauty Evo* (SE)",
+     "winnerNo": 1,
+     "winnerOdds": 5.91,
+     "winnerCrowd": 0.144
     }
    ],
    "rows": 12,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 1.2,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 2,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 194.23
   }
  ],
  "valueSingle": {
@@ -1316,14 +1320,15 @@
   "oddsMorning": 2.91,
   "stake": 1,
   "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "status": "lost",
+  "ret": 0
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 0 of 1; R3 went to #3 Tesoro Unico* (SE), backed by 30% of the crowd (and 1 more miss); Outsider #12 in R4 lost.",
  "note": "Built from Veikkaus feed at T4 pool 228815537.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-24\n🎯 Toto4 – Eskilstuna: 12 rows × €0.10 = €1.20\nR3 11:32: #4 Pachamama* (SE) (36%, crowd 29%)\nR4 11:47: #5 Bravo Vincero* (SE) (25%, crowd 28%) / #8 Top Dog* (SE) (23%, crowd 36%) / 🐴 #12 Bellamy McLin* (SE) (4%, crowd 1%)\n   🐴 outsider #12: chance above crowd's (edge 4.28); bad draw last time (post 10)\nR5 12:03: #7 Global Game* (SE) (32%, crowd 46%) / #5 Björkhagas Nova* (SE) (19%, crowd 13%)\nR6 12:19: #7 Husar Brick* (SE) (33%, crowd 28%) / #1 Beauty Evo* (SE) (16%, crowd 14%)\n💎 Value single: R3 #4 Pachamama* (SE) – chance 36% vs crowd 29% (edge 1.25)",
-  "midday": "🕛 Midday check – 2026-12-24\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-24\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-24\n🎯 Toto4 – Eskilstuna: 2/4 races right – lost (cost €1.20)\nR3: ❌ won by #3 Tesoro Unico* (SE) (2.88, crowd 30%)\nR4: ❌ won by #9 Philippe Pheloppe* (SE) (6.27, crowd 14%)\nR5: ✅ won by #7 Global Game* (SE) (1.82, crowd 46%)\nR6: ✅ won by #1 Beauty Evo* (SE) (5.91, crowd 14%)\n💎 Value single: #4 Pachamama* (SE) ❌ lost (€1)\nToday: -€1.20 (system)\nRunning – system: 0/7 games, 16/34 races right (expected 16.6), staked €10.00 → returned €0.00 (-100%)\nRunning – value singles: 1/7 won, staked €7.00 → returned €5.56 (-21%)\nValue picks: 6/31 won (expected 8.9)\nSingle picks held in 0 of 1; R3 went to #3 Tesoro Unico* (SE), backed by 30% of the crowd (and 1 more miss); Outsider #12 in R4 lost.\n🔧 v3: Market up (winners scored higher); breaks and form down (losers scored as high or higher); value threshold lowered (value picks beat the crowd)."
  }
 }

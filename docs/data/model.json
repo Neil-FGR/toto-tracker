@@ -27,6 +27,10 @@
   {
    "date": "2026-12-18",
    "change": "Standalone version: picks now come from code reading the Veikkaus toto feed, run free on GitHub. Same weights and rules; tips, trainer and track conditions held neutral as the feed lacks them."
+  },
+  {
+   "date": "2026-12-24",
+   "change": "v3: Market up (winners scored higher); breaks and form down (losers scored as high or higher); value threshold lowered (value picks beat the crowd)."
   }
  ],
  "factor_guide": {
@@ -89,24 +93,25 @@
   },
   "value": {
    "how": "For each runner, crowd = share of the pool backing it (Veikkaus play % / V75 %), or if not found, implied from toto win odds: (1/odds) normalised to sum 1 in the race (crowdEst true). edge = prob / crowd. Value horse: edge >= min_edge. Overbacked: edge < overbacked_edge. Banker (single horse) only if its prob >= rules.toto.banker_prob AND edge >= 1.0. If the race favourite is overbacked, don't bank it: spread that race (2+ horses) and prefer adding a value horse as the extra pick. When choosing between two horses with similar prob, take the higher edge.",
-   "min_edge": 1.2,
+   "min_edge": 1.15,
    "overbacked_edge": 0.8
   },
-  "softmax_k": 0.9
+  "softmax_k": 0.9,
+  "last_adjust_at": 7
  },
- "version": 2,
+ "version": 3,
  "weights": {
-  "breaks": 0.08,
-  "conditions": 0.02,
-  "distance": 0.05,
-  "driver": 0.12,
-  "form": 0.2,
-  "freshness": 0.03,
-  "market": 0.14,
-  "post": 0.1,
-  "shoes": 0.05,
-  "tips": 0.05,
-  "trainer": 0.06,
-  "winrate": 0.1
+  "breaks": 0.0623,
+  "conditions": 0.0207,
+  "distance": 0.0475,
+  "driver": 0.1214,
+  "form": 0.1961,
+  "freshness": 0.0291,
+  "market": 0.1533,
+  "post": 0.1047,
+  "shoes": 0.051,
+  "tips": 0.0516,
+  "trainer": 0.0604,
+  "winrate": 0.1018
  }
 }
