@@ -1,0 +1,51 @@
+{
+ "allowsBetfile": true,
+ "allowsCalculator": true,
+ "allowsFractions": true,
+ "allowsPikapeli": true,
+ "betTypes": [
+  "T4",
+  "T4P"
+ ],
+ "cardId": 443841924,
+ "firstRaceId": 3477738080,
+ "firstRaceStartTime": 1798294320000,
+ "hasCombinations": false,
+ "netPool": 6224052,
+ "netSales": 8298733,
+ "operatorMaintenance": false,
+ "poolId": 228812016,
+ "poolName": "Toto4",
+ "poolStatus": "FINAL",
+ "poolType": "T4",
+ "races": [
+  {
+   "raceId": 3477738080,
+   "raceNumber": 1
+  },
+  {
+   "raceId": 3477738087,
+   "raceNumber": 2
+  },
+  {
+   "raceId": 3477738094,
+   "raceNumber": 3
+  },
+  {
+   "raceId": 3477738101,
+   "raceNumber": 4
+  }
+ ],
+ "rules": {
+  "allowsCentsWagering": true,
+  "bettingLimitRule": {
+   "combinationPercentage": 0,
+   "maximumNumberOfCombinations": 0,
+   "maximumNumberOfSystems": 500,
+   "maximumNumberPerCombination": 0
+  },
+  "maximumCostAmount": 1000000,
+  "maximumStake": 1000000,
+  "minimumStake": 20
+ }
+}
