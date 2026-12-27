@@ -311,9 +311,10 @@
       }
      ],
      "favourite": 4,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Hello Darkness (SE)",
+     "winnerNo": 1,
+     "winnerOdds": 3.89,
+     "winnerCrowd": 0.224
     },
     {
      "race": 7,
@@ -735,9 +736,10 @@
       }
      ],
      "favourite": 2,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Likan Lupaus",
+     "winnerNo": 5,
+     "winnerOdds": 4.88,
+     "winnerCrowd": 0.178
     },
     {
      "race": 8,
@@ -1041,9 +1043,10 @@
       }
      ],
      "favourite": 5,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Killer Journey (SE)",
+     "winnerNo": 5,
+     "winnerOdds": 1.65,
+     "winnerCrowd": 0.527
     },
     {
      "race": 9,
@@ -1325,9 +1328,10 @@
       }
      ],
      "favourite": 2,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Mountain Wolverine",
+     "winnerNo": 10,
+     "winnerOdds": 43.81,
+     "winnerCrowd": 0.02
     },
     {
      "race": 10,
@@ -1683,9 +1687,10 @@
       }
      ],
      "favourite": 4,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Stonecapes Yam",
+     "winnerNo": 4,
+     "winnerOdds": 3.46,
+     "winnerCrowd": 0.251
     },
     {
      "race": 11,
@@ -1989,9 +1994,10 @@
       }
      ],
      "favourite": 4,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "V.G. Over Speed",
+     "winnerNo": 4,
+     "winnerOdds": 1.85,
+     "winnerCrowd": 0.469
     },
     {
      "race": 12,
@@ -2273,21 +2279,22 @@
       }
      ],
      "favourite": 3,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Dundee As (IT)",
+     "winnerNo": 10,
+     "winnerOdds": 8.05,
+     "winnerCrowd": 0.108
     }
    ],
    "rows": 9,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 0.9,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 4,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 70708.29
   }
  ],
  "valueSingle": {
@@ -2299,15 +2306,16 @@
   "edge": 1.38,
   "oddsMorning": 1.96,
   "stake": 1,
-  "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "oddsFinal": 1.85,
+  "status": "won",
+  "ret": 1.85
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 2 of 5; R6 went to #1 Hello Darkness (SE), backed by 22% of the crowd (and 2 more misses); Outsider #8 in R7 lost.",
  "note": "Built from Veikkaus feed at T75 pool 228812408.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-26\n🎯 Toto75 – Vermo (jackpot €43825.08): 9 rows × €0.10 = €0.90\nR6 14:45: #2 Gaudy Artist (25%, crowd 23%)\nR7 15:07: #5 Likan Lupaus (20%, crowd 18%) / #7 Costner (19%, crowd 16%) / 🐴 #8 Onon Nopsavauhti (5%, crowd 2%)\n   🐴 outsider #8: chance above crowd's (edge 2.81)\nR8 15:29: #5 Killer Journey (SE) (31%, crowd 53%)\nR9 15:51: #2 Kiikku's Gagnant (54%, crowd 46%)\nR10 16:13: #7 Miss Vanjie* (SE) (24%, crowd 20%) / #6 Hollywood Wania (14%, crowd 14%) / #4 Stonecapes Yam (17%, crowd 22%)\nR11 16:34: #4 V.G. Over Speed (61%, crowd 44%)\nR12 16:55: #3 Grande No Less (29%, crowd 22%)\n💎 Value single: R11 #4 V.G. Over Speed – chance 61% vs crowd 44% (edge 1.38)",
-  "midday": "🕛 Midday check – 2026-12-26\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-26\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-26\n🎯 Toto75 – Vermo: 4/7 races right – lost (cost €0.90)\nR6: ❌ won by #1 Hello Darkness (SE) (3.89, crowd 22%)\nR7: ✅ won by #5 Likan Lupaus (4.88, crowd 18%)\nR8: ✅ won by #5 Killer Journey (SE) (1.65, crowd 53%)\nR9: ❌ won by #10 Mountain Wolverine (43.81, crowd 2%)\nR10: ✅ won by #4 Stonecapes Yam (3.46, crowd 25%)\nR11: ✅ won by #4 V.G. Over Speed (1.85, crowd 47%)\nR12: ❌ won by #10 Dundee As (IT) (8.05, crowd 11%)\n💎 Value single: #4 V.G. Over Speed ✅ won at 1.85 → €1.85\nToday: -€0.90 (system)\nRunning – system: 0/9 games, 22/45 races right (expected 21.6), staked €12.10 → returned €0.00 (-100%)\nRunning – value singles: 2/9 won, staked €9.00 → returned €7.41 (-18%)\nValue picks: 8/38 won (expected 11.0)\nSingle picks held in 2 of 5; R6 went to #1 Hello Darkness (SE), backed by 22% of the crowd (and 2 more misses); Outsider #8 in R7 lost."
  }
 }

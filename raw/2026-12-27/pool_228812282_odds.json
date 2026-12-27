@@ -1,0 +1,106 @@
+{
+ "poolId": 228812282,
+ "poolType": "VOI",
+ "netSales": 239880,
+ "netPool": 208695,
+ "updatedString": "2026-12-26T15:08:06",
+ "updated": 1798290486312,
+ "odds": [
+  {
+   "runnerNumber": 1,
+   "probable": 841,
+   "amount": 24797,
+   "t75percent": 1120
+  },
+  {
+   "runnerNumber": 2,
+   "probable": 440,
+   "amount": 47400,
+   "t75percent": 1794
+  },
+  {
+   "runnerNumber": 3,
+   "probable": 3904,
+   "amount": 5345,
+   "t75percent": 231
+  },
+  {
+   "runnerNumber": 4,
+   "probable": 1621,
+   "amount": 12870,
+   "t75percent": 345
+  },
+  {
+   "runnerNumber": 5,
+   "probable": 488,
+   "amount": 42694,
+   "t75percent": 1572
+  },
+  {
+   "runnerNumber": 6,
+   "probable": 2178,
+   "amount": 9581,
+   "t75percent": 616
+  },
+  {
+   "runnerNumber": 7,
+   "probable": 557,
+   "amount": 37408,
+   "t75percent": 2022
+  },
+  {
+   "runnerNumber": 8,
+   "probable": 4539,
+   "amount": 4597,
+   "t75percent": 294
+  },
+  {
+   "runnerNumber": 9,
+   "probable": 4461,
+   "amount": 4678,
+   "t75percent": 55
+  },
+  {
+   "runnerNumber": 10,
+   "probable": 3369,
+   "amount": 6193,
+   "t75percent": 149
+  },
+  {
+   "runnerNumber": 11,
+   "amount": 0,
+   "scratched": true,
+   "t75percent": 0
+  },
+  {
+   "runnerNumber": 12,
+   "probable": 2337,
+   "amount": 8930,
+   "t75percent": 345
+  },
+  {
+   "runnerNumber": 13,
+   "probable": 1536,
+   "amount": 13579,
+   "t75percent": 576
+  },
+  {
+   "runnerNumber": 14,
+   "probable": 6519,
+   "amount": 3201,
+   "t75percent": 90
+  },
+  {
+   "runnerNumber": 15,
+   "probable": 16912,
+   "amount": 1234,
+   "t75percent": 11
+  },
+  {
+   "runnerNumber": 16,
+   "probable": 1201,
+   "amount": 17373,
+   "t75percent": 779
+  }
+ ]
+}
