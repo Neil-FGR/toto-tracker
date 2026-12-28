@@ -223,9 +223,10 @@
       }
      ],
      "favourite": 7,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Global Freedom (SE)",
+     "winnerNo": 7,
+     "winnerOdds": 1.92,
+     "winnerCrowd": 0.453
     },
     {
      "race": 5,
@@ -467,9 +468,10 @@
       }
      ],
      "favourite": 5,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Jewel Maker (SE)",
+     "winnerNo": 7,
+     "winnerOdds": 4.63,
+     "winnerCrowd": 0.188
     },
     {
      "race": 6,
@@ -711,9 +713,10 @@
       }
      ],
      "favourite": 3,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Piletti Pee",
+     "winnerNo": 7,
+     "winnerOdds": 11.25,
+     "winnerCrowd": 0.077
     },
     {
      "race": 7,
@@ -1025,21 +1028,22 @@
       }
      ],
      "favourite": 2,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Felix Orlando (SE)",
+     "winnerNo": 8,
+     "winnerOdds": 6.47,
+     "winnerCrowd": 0.134
     }
    ],
    "rows": 12,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 1.2,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 1,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 647.05
   }
  ],
  "valueSingle": {
@@ -1052,14 +1056,15 @@
   "oddsMorning": 4.19,
   "stake": 1,
   "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "status": "lost",
+  "ret": 0
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 0 of 1; R4 went to #7 Global Freedom (SE), backed by 45% of the crowd (and 2 more misses).",
  "note": "Built from Veikkaus feed at T4 pool 228815502.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-27\n🎯 Toto4 – Oulu: 12 rows × €0.10 = €1.20\nR4 14:10: #5 Champagne Love (SE) (59%, crowd 21%)\nR5 14:30: #5 Frozen A.F. (SE) (40%, crowd 34%) / #1 Rusty Cage (21%, crowd 9%)\nR6 14:50: #8 Comfortti (26%, crowd 17%) / #4 Missin Valma (20%, crowd 8%)\nR7 15:10: #2 Highlight Bogeyman (27%, crowd 38%) / #8 Felix Orlando (SE) (18%, crowd 13%) / #7 Adde S.H. (SE) (18%, crowd 18%)\n💎 Value single: R4 #5 Champagne Love (SE) – chance 59% vs crowd 21% (edge 2.85)",
-  "midday": "🕛 Midday check – 2026-12-27\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-27\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-27\n🎯 Toto4 – Oulu: 1/4 races right – lost (cost €1.20)\nR4: ❌ won by #7 Global Freedom (SE) (1.92, crowd 45%)\nR5: ❌ won by #7 Jewel Maker (SE) (4.63, crowd 19%)\nR6: ❌ won by #7 Piletti Pee (11.25, crowd 8%)\nR7: ✅ won by #8 Felix Orlando (SE) (6.47, crowd 13%)\n💎 Value single: #5 Champagne Love (SE) ❌ lost (€1)\nToday: -€1.20 (system)\nRunning – system: 0/10 games, 23/49 races right (expected 23.9), staked €13.30 → returned €0.00 (-100%)\nRunning – value singles: 2/10 won, staked €10.00 → returned €7.41 (-26%)\nValue picks: 9/44 won (expected 12.8)\nSingle picks held in 0 of 1; R4 went to #7 Global Freedom (SE), backed by 45% of the crowd (and 2 more misses)."
  }
 }
