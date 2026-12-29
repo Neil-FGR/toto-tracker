@@ -1,18 +1,18 @@
 {
- "games": 10,
+ "games": 11,
  "gamesWon": 0,
- "races": 49,
- "racesRight": 23,
- "expected": 23.909,
- "staked": 13.3,
+ "races": 53,
+ "racesRight": 24,
+ "expected": 25.702,
+ "staked": 14.5,
  "returned": 0.0,
- "vsBets": 10,
+ "vsBets": 11,
  "vsWon": 2,
- "vsStaked": 10.0,
+ "vsStaked": 11.0,
  "vsReturned": 7.41,
- "valuePicks": 44,
+ "valuePicks": 49,
  "valueWon": 9,
- "valueExpected": 12.793000000000003,
+ "valueExpected": 13.903000000000004,
  "roi": -100.0,
- "vsRoi": -25.900000000000002
+ "vsRoi": -32.63636363636363
 }
