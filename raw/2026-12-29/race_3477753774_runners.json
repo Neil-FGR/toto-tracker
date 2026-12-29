@@ -3,11 +3,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1393
+     "percentage": 1344
     },
     "DUO": {
-     "firstRace": 108,
-     "secondRace": 840
+     "firstRace": 77,
+     "secondRace": 860
     }
    },
    "birthDate": "2019-01-01",
@@ -314,11 +314,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 3089
+     "percentage": 3412
     },
     "DUO": {
-     "firstRace": 592,
-     "secondRace": 4667
+     "firstRace": 0,
+     "secondRace": 5316
     }
    },
    "birthDate": "2020-01-01",
@@ -625,11 +625,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1001
+     "percentage": 1416
     },
     "DUO": {
-     "firstRace": 108,
-     "secondRace": 858
+     "firstRace": 63,
+     "secondRace": 890
     }
    },
    "birthDate": "2018-01-01",
@@ -936,11 +936,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 32
+     "percentage": 6
     },
     "DUO": {
-     "firstRace": 191,
-     "secondRace": 26
+     "firstRace": 218,
+     "secondRace": 9
     }
    },
    "birthDate": "2021-01-01",
@@ -1260,11 +1260,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1129
+     "percentage": 1061
     },
     "DUO": {
-     "firstRace": 183,
-     "secondRace": 900
+     "firstRace": 117,
+     "secondRace": 618
     }
    },
    "birthDate": "2018-01-01",
@@ -1570,11 +1570,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 433
+     "percentage": 229
     },
     "DUO": {
-     "firstRace": 1106,
-     "secondRace": 251
+     "firstRace": 1327,
+     "secondRace": 161
     }
    },
    "birthDate": "2016-01-01",
@@ -1881,11 +1881,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1410
+     "percentage": 1083
     },
     "DUO": {
-     "firstRace": 8,
-     "secondRace": 1148
+     "firstRace": 3,
+     "secondRace": 778
     }
    },
    "birthDate": "2019-01-01",
@@ -2191,11 +2191,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1514
+     "percentage": 1453
     },
     "DUO": {
-     "firstRace": 1098,
-     "secondRace": 1314
+     "firstRace": 884,
+     "secondRace": 1371
     }
    },
    "birthDate": "2015-01-01",
