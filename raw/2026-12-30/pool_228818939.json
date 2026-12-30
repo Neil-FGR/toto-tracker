@@ -1,0 +1,49 @@
+{
+ "allowsBetfile": true,
+ "allowsCalculator": true,
+ "allowsFractions": true,
+ "allowsPikapeli": true,
+ "betTypes": [
+  "T5",
+  "T5P"
+ ],
+ "cardId": 443846285,
+ "firstRaceId": 3477753046,
+ "firstRaceStartTime": 1798643460000,
+ "hasCombinations": true,
+ "netPool": 2794654,
+ "netSales": 4299469,
+ "operatorMaintenance": false,
+ "poolId": 228818939,
+ "poolName": "Toto5",
+ "poolStatus": "FINAL",
+ "poolType": "T5",
+ "races": [
+  {
+   "raceId": 3477753046,
+   "raceNumber": 4
+  },
+  {
+   "raceId": 3477753053,
+   "raceNumber": 5
+  },
+  {
+   "raceId": 3477753760,
+   "raceNumber": 6
+  },
+  {
+   "raceId": 3477753767,
+   "raceNumber": 7
+  },
+  {
+   "raceId": 3477753774,
+   "raceNumber": 8
+  }
+ ],
+ "rules": {
+  "allowsCentsWagering": true,
+  "maximumCostAmount": 1000000,
+  "maximumStake": 1000000,
+  "minimumStake": 10
+ }
+}
