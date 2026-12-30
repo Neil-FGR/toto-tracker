@@ -3,12 +3,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1882
+     "percentage": 1700
     },
     "TRO": {
-     "firstPlace": 2243,
+     "firstPlace": 2045,
      "secondPlace": 1615,
-     "thirdPlace": 1414
+     "thirdPlace": 1359
     }
    },
    "birthDate": "2021-01-01",
@@ -315,12 +315,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1426
+     "percentage": 1768
     },
     "TRO": {
-     "firstPlace": 1292,
-     "secondPlace": 1545,
-     "thirdPlace": 1372
+     "firstPlace": 1560,
+     "secondPlace": 1585,
+     "thirdPlace": 1338
     }
    },
    "birthDate": "2022-01-01",
@@ -628,12 +628,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 175
+     "percentage": 97
     },
     "TRO": {
-     "firstPlace": 75,
-     "secondPlace": 113,
-     "thirdPlace": 175
+     "firstPlace": 43,
+     "secondPlace": 99,
+     "thirdPlace": 172
     }
    },
    "birthDate": "2016-01-01",
@@ -890,7 +890,7 @@
    "runnerId": 1062755444,
    "scratched": false,
    "sire": "Weingartner* (US)",
-   "specialCart": "UNKNOWN",
+   "specialCart": "NO",
    "startNumber": 3,
    "startTrack": 3,
    "stats": {
@@ -943,12 +943,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1712
+     "percentage": 1998
     },
     "TRO": {
-     "firstPlace": 1883,
-     "secondPlace": 1738,
-     "thirdPlace": 1500
+     "firstPlace": 2270,
+     "secondPlace": 1803,
+     "thirdPlace": 1393
     }
    },
    "birthDate": "2023-01-01",
@@ -1254,12 +1254,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 87
+     "percentage": 16
     },
     "TRO": {
-     "firstPlace": 156,
-     "secondPlace": 85,
-     "thirdPlace": 23
+     "firstPlace": 51,
+     "secondPlace": 27,
+     "thirdPlace": 9
     }
    },
    "birthDate": "2021-01-01",
@@ -1544,12 +1544,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1026
+     "percentage": 751
     },
     "TRO": {
-     "firstPlace": 922,
-     "secondPlace": 769,
-     "thirdPlace": 823
+     "firstPlace": 683,
+     "secondPlace": 743,
+     "thirdPlace": 833
     }
    },
    "birthDate": "2021-01-01",
@@ -1856,12 +1856,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 717
+     "percentage": 913
     },
     "TRO": {
-     "firstPlace": 449,
-     "secondPlace": 857,
-     "thirdPlace": 1006
+     "firstPlace": 689,
+     "secondPlace": 1044,
+     "thirdPlace": 1187
     }
    },
    "birthDate": "2021-01-01",
@@ -2167,12 +2167,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 352
+     "percentage": 247
     },
     "TRO": {
-     "firstPlace": 225,
-     "secondPlace": 515,
-     "thirdPlace": 479
+     "firstPlace": 178,
+     "secondPlace": 357,
+     "thirdPlace": 444
     }
    },
    "birthDate": "2021-01-01",
@@ -2478,12 +2478,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1030
+     "percentage": 1105
     },
     "TRO": {
-     "firstPlace": 1548,
-     "secondPlace": 1291,
-     "thirdPlace": 1404
+     "firstPlace": 1475,
+     "secondPlace": 1225,
+     "thirdPlace": 1256
     }
    },
    "birthDate": "2023-01-01",
@@ -2784,12 +2784,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 344
+     "percentage": 279
     },
     "TRO": {
-     "firstPlace": 136,
-     "secondPlace": 200,
-     "thirdPlace": 313
+     "firstPlace": 163,
+     "secondPlace": 294,
+     "thirdPlace": 504
     }
    },
    "birthDate": "2020-01-01",
@@ -3096,12 +3096,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 97
+     "percentage": 110
     },
     "TRO": {
-     "firstPlace": 76,
-     "secondPlace": 67,
-     "thirdPlace": 175
+     "firstPlace": 60,
+     "secondPlace": 109,
+     "thirdPlace": 213
     }
    },
    "birthDate": "2022-01-01",
@@ -3408,12 +3408,12 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1157
+     "percentage": 1021
     },
     "TRO": {
-     "firstPlace": 1000,
-     "secondPlace": 1210,
-     "thirdPlace": 1322
+     "firstPlace": 791,
+     "secondPlace": 1103,
+     "thirdPlace": 1296
     }
    },
    "birthDate": "2022-01-01",
@@ -3665,7 +3665,7 @@
    "runnerId": 1062755507,
    "scratched": false,
    "sire": "Googoo Gaagaa* (US)",
-   "specialCart": "UNKNOWN",
+   "specialCart": "NO",
    "startNumber": 12,
    "startTrack": 12,
    "stats": {

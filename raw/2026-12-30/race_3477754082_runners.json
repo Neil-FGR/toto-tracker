@@ -3,11 +3,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 2378
+     "percentage": 2338
     },
     "DUO": {
-     "firstRace": 2818,
-     "secondRace": 4855
+     "firstRace": 0,
+     "secondRace": 4532
     }
    },
    "birthDate": "2020-01-01",
@@ -314,11 +314,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 487
+     "percentage": 444
     },
     "DUO": {
-     "firstRace": 239,
-     "secondRace": 434
+     "firstRace": 283,
+     "secondRace": 330
     }
    },
    "birthDate": "2017-01-01",
@@ -625,11 +625,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 415
+     "percentage": 391
     },
     "DUO": {
-     "firstRace": 196,
-     "secondRace": 887
+     "firstRace": 258,
+     "secondRace": 719
     }
    },
    "birthDate": "2014-01-01",
@@ -936,10 +936,10 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 601
+     "percentage": 505
     },
     "DUO": {
-     "firstRace": 620,
+     "firstRace": 600,
      "secondRace": 0
     }
    },
@@ -1247,11 +1247,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 605
+     "percentage": 558
     },
     "DUO": {
-     "firstRace": 283,
-     "secondRace": 10
+     "firstRace": 580,
+     "secondRace": 3
     }
    },
    "birthDate": "2017-01-01",
@@ -1504,7 +1504,7 @@
    "runnerId": 1062755752,
    "scratched": false,
    "sire": "Quaker Jet* (FR)",
-   "specialCart": "UNKNOWN",
+   "specialCart": "NO",
    "startNumber": 5,
    "startTrack": 5,
    "stats": {
@@ -1558,11 +1558,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 800
+     "percentage": 1098
     },
     "DUO": {
-     "firstRace": 363,
-     "secondRace": 2471
+     "firstRace": 1128,
+     "secondRace": 3065
     }
    },
    "birthDate": "2016-01-01",
@@ -1869,11 +1869,11 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 2955
+     "percentage": 2591
     },
     "DUO": {
-     "firstRace": 3392,
-     "secondRace": 1346
+     "firstRace": 4458,
+     "secondRace": 1356
     }
    },
    "birthDate": "2016-01-01",
@@ -2182,7 +2182,7 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 5
+     "percentage": 2
     },
     "DUO": {
      "firstRace": 0,
@@ -2507,10 +2507,10 @@
   {
    "betPercentages": {
     "KAK": {
-     "percentage": 1761
+     "percentage": 2079
     },
     "DUO": {
-     "firstRace": 2090,
+     "firstRace": 2696,
      "secondRace": 0
     }
    },
