@@ -253,9 +253,10 @@
       }
      ],
      "favourite": 8,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Smoked Gekko",
+     "winnerNo": 8,
+     "winnerOdds": 3.2,
+     "winnerCrowd": 0.272
     },
     {
      "race": 7,
@@ -563,9 +564,10 @@
       }
      ],
      "favourite": 2,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Seaside Vice",
+     "winnerNo": 11,
+     "winnerOdds": 83.6,
+     "winnerCrowd": 0.01
     },
     {
      "race": 8,
@@ -807,9 +809,10 @@
       }
      ],
      "favourite": 7,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Fly By Me",
+     "winnerNo": 1,
+     "winnerOdds": 3.54,
+     "winnerCrowd": 0.245
     },
     {
      "race": 9,
@@ -959,21 +962,22 @@
       }
      ],
      "favourite": 1,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Paavolan Hurmos",
+     "winnerNo": 6,
+     "winnerOdds": 2.99,
+     "winnerCrowd": 0.29
     }
    ],
    "rows": 12,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 1.2,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 2,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 2831.59
   }
  ],
  "valueSingle": {
@@ -985,15 +989,16 @@
   "edge": 2.02,
   "oddsMorning": 6.4,
   "stake": 1,
-  "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "oddsFinal": 2.99,
+  "status": "won",
+  "ret": 2.99
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 0 of 1; R7 went to #11 Seaside Vice, backed by 1% of the crowd (and 1 more miss); Outsider #6 in R6 lost.",
  "note": "Built from Veikkaus feed at T4 pool 228820605.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-30\n🎯 Toto4 – Jokimaa: 12 rows × €0.10 = €1.20\nR6 20:03: #8 Smoked Gekko (40%, crowd 25%) / #3 Rigoletto (17%, crowd 20%) / 🐴 #6 Sahara Comeundone (4%, crowd 4%)\n   🐴 outsider #6: top driver (19% wins); broke last time, decent form before\nR7 20:24: #2 Ms Fiery (40%, crowd 46%) / #1 Cold Heart (15%, crowd 10%)\nR8 20:44: #1 Fly By Me (41%, crowd 21%) / #7 Callela Ikaros (21%, crowd 35%)\nR9 21:04: #1 Morison (45%, crowd 54%)\n💎 Value single: R9 #6 Paavolan Hurmos – chance 27% vs crowd 14% (edge 2.02)",
-  "midday": "🕛 Midday check – 2026-12-30\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-30\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-30\n🎯 Toto4 – Jokimaa: 2/4 races right – lost (cost €1.20)\nR6: ✅ won by #8 Smoked Gekko (3.20, crowd 27%)\nR7: ❌ won by #11 Seaside Vice (83.60, crowd 1%)\nR8: ✅ won by #1 Fly By Me (3.54, crowd 24%)\nR9: ❌ won by #6 Paavolan Hurmos (2.99, crowd 29%)\n💎 Value single: #6 Paavolan Hurmos ✅ won at 2.99 → €2.99\nToday: -€1.20 (system)\nRunning – system: 0/13 games, 26/62 races right (expected 30.8), staked €16.90 → returned €0.00 (-100%)\nRunning – value singles: 3/13 won, staked €13.00 → returned €10.40 (-20%)\nValue picks: 11/59 won (expected 16.8)\nSingle picks held in 0 of 1; R7 went to #11 Seaside Vice, backed by 1% of the crowd (and 1 more miss); Outsider #6 in R6 lost."
  }
 }
