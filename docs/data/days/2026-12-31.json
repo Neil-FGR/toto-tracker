@@ -245,9 +245,10 @@
       }
      ],
      "favourite": 3,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Penny Westwood* (SE)",
+     "winnerNo": 3,
+     "winnerOdds": 1.75,
+     "winnerCrowd": 0.484
     },
     {
      "race": 2,
@@ -555,9 +556,10 @@
       }
      ],
      "favourite": 5,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Cornelia Palema* (SE)",
+     "winnerNo": 5,
+     "winnerOdds": 2.28,
+     "winnerCrowd": 0.372
     },
     {
      "race": 3,
@@ -913,9 +915,10 @@
       }
      ],
      "favourite": 10,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Perfect Score Ås* (SE)",
+     "winnerNo": 2,
+     "winnerOdds": 65.72,
+     "winnerCrowd": 0.013
     },
     {
      "race": 4,
@@ -1267,21 +1270,22 @@
       }
      ],
      "favourite": 11,
-     "winner": null,
-     "winnerNo": null,
-     "winnerOdds": null
+     "winner": "Marshmallow* (SE)",
+     "winnerNo": 12,
+     "winnerOdds": 8.67,
+     "winnerCrowd": 0.098
     }
    ],
    "rows": 12,
    "stakePerRow": 0.1,
    "priceEst": true,
    "cost": 1.2,
-   "status": "pending",
-   "legsCorrect": null,
+   "status": "lost",
+   "legsCorrect": 3,
    "payout": null,
-   "ret": null,
+   "ret": 0.0,
    "poolPer1": null,
-   "accaPer1": null
+   "accaPer1": 2273.47
   }
  ],
  "valueSingle": {
@@ -1293,15 +1297,16 @@
   "edge": 1.0,
   "oddsMorning": 1.75,
   "stake": 1,
-  "oddsFinal": null,
-  "status": "pending",
-  "ret": null
+  "oddsFinal": 1.75,
+  "status": "won",
+  "ret": 1.75
  },
  "midday": "No changes – no scratchings among our picks; crowd shares refreshed.",
- "review": "",
+ "review": "Single picks held in 1 of 1; R4 went to #12 Marshmallow* (SE), backed by 10% of the crowd; Outsider #5 in R3 lost.",
  "note": "Built from Veikkaus feed at T4 pool 228831273.",
  "messages": {
   "morning": "🌅 Picks – 2026-12-31\n🎯 Toto4 – Axevalla: 12 rows × €0.10 = €1.20\nR1 14:30: #3 Penny Westwood* (SE) (48%, crowd 48%)\nR2 14:52: #5 Cornelia Palema* (SE) (20%, crowd 37%) / #6 Get in Your Pj's* (SE) (19%, crowd 21%)\nR3 15:14: #7 Can't be Ruled* (SE) (11%, crowd 10%) / #2 Perfect Score Ås* (SE) (8%, crowd 1%) / 🐴 #5 Wild Night* (SE) (6%, crowd 1%)\n   🐴 outsider #5: chance above crowd's (edge 4.57)\nR4 15:37: #11 Damon Hill* (SE) (20%, crowd 22%) / #7 Corsa Commander* (SE) (19%, crowd 20%)\n💎 Value single: R1 #3 Penny Westwood* (SE) – chance 48% vs crowd 48% (edge 1.0)",
-  "midday": "🕛 Midday check – 2026-12-31\nNo changes – no scratchings among our picks; crowd shares refreshed."
+  "midday": "🕛 Midday check – 2026-12-31\nNo changes – no scratchings among our picks; crowd shares refreshed.",
+  "evening": "🏁 Results – 2026-12-31\n🎯 Toto4 – Axevalla: 3/4 races right – lost (cost €1.20)\nR1: ✅ won by #3 Penny Westwood* (SE) (1.75, crowd 48%)\nR2: ✅ won by #5 Cornelia Palema* (SE) (2.28, crowd 37%)\nR3: ✅ won by #2 Perfect Score Ås* (SE) (65.72, crowd 1%)\nR4: ❌ won by #12 Marshmallow* (SE) (8.67, crowd 10%)\n💎 Value single: #3 Penny Westwood* (SE) ✅ won at 1.75 → €1.75\nToday: -€1.20 (system)\nRunning – system: 0/14 games, 29/66 races right (expected 32.3), staked €18.10 → returned €0.00 (-100%)\nRunning – value singles: 4/14 won, staked €14.00 → returned €12.15 (-13%)\nValue picks: 13/68 won (expected 18.3)\nSingle picks held in 1 of 1; R4 went to #12 Marshmallow* (SE), backed by 10% of the crowd; Outsider #5 in R3 lost.\n🔧 v4: breaks and distance down (losers scored as high or higher); bankers stricter (won 3 of 12); value threshold lowered (value picks beat the crowd)."
  }
 }

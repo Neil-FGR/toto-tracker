@@ -1,0 +1,342 @@
+{
+ "collection": [
+  {
+   "bonusPools": [],
+   "cancelled": false,
+   "cardId": 443855504,
+   "country": "FI",
+   "currentRaceNumber": 9,
+   "currentRaceStartTime": 1798801620000,
+   "firstRaceStart": 1798801620000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [],
+   "lastRaceOfficial": 1798811435089,
+   "lunchRaces": false,
+   "mainPerformance": true,
+   "meetDate": "2027-01-01",
+   "minutesToPost": -128,
+   "pools": [
+    "VOI",
+    "SIJ",
+    "KAK",
+    "TRO",
+    "DUO",
+    "T5"
+   ],
+   "priority": 1,
+   "raceType": "TROT",
+   "totoPools": [
+    "T5"
+   ],
+   "trackAbbreviation": "J",
+   "trackName": "Jyväskylä",
+   "trackNumber": 8,
+   "vowedPayoutPools": []
+  },
+  {
+   "bonusPools": [],
+   "cancelled": false,
+   "cardId": 443854664,
+   "country": "SE",
+   "currentRaceNumber": 9,
+   "currentRaceStartTime": 1798807599000,
+   "firstRaceStart": 1798807599000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [
+    {
+     "amount": 39013547,
+     "description": "Ainoalle täysosumalle noin 900 000 € - Jackpot 390 135 €",
+     "firstRaceId": 3477791322,
+     "header": "",
+     "poolId": 228834794,
+     "poolType": "T75",
+     "type": "jackpot"
+    }
+   ],
+   "lunchRaces": false,
+   "mainPerformance": false,
+   "meetDate": "2027-01-01",
+   "minutesToPost": -2,
+   "pools": [
+    "VOI",
+    "SIJ",
+    "KAK",
+    "TRO",
+    "DUO",
+    "EKS",
+    "T4",
+    "T75"
+   ],
+   "priority": 2,
+   "raceType": "TROT",
+   "totoPools": [
+    "T4",
+    "T75"
+   ],
+   "trackAbbreviation": "Kx",
+   "trackName": "Kalmar",
+   "trackNumber": 54,
+   "vowedPayoutPools": []
+  },
+  {
+   "bonusPools": [],
+   "cancelled": false,
+   "cardId": 443856764,
+   "country": "NO",
+   "currentRaceNumber": 1,
+   "currentRaceStartTime": 1798825200000,
+   "firstRaceStart": 1798825200000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [
+    {
+     "amount": 5811226,
+     "description": "Potti jopa 180 000 € - Jackpot 58 112 €",
+     "firstRaceId": 3477796880,
+     "header": "Jackpot 58 112 €",
+     "poolId": 228837895,
+     "poolType": "T64",
+     "type": "jackpot"
+    }
+   ],
+   "lunchRaces": false,
+   "mainPerformance": false,
+   "meetDate": "2027-01-01",
+   "minutesToPost": 110,
+   "pools": [
+    "VOI",
+    "SIJ",
+    "KAK",
+    "TRO",
+    "T4",
+    "T64"
+   ],
+   "priority": 3,
+   "raceType": "TROT",
+   "totoPools": [
+    "T4",
+    "T64"
+   ],
+   "trackAbbreviation": "Ja",
+   "trackName": "Jarlsberg",
+   "trackNumber": 64,
+   "vowedPayoutPools": []
+  },
+  {
+   "bonusPools": [],
+   "cancelled": false,
+   "cardId": 443860691,
+   "country": "DE",
+   "currentRaceNumber": 3,
+   "currentRaceStartTime": 1798817880000,
+   "firstRaceStart": 1798817880000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [],
+   "lunchRaces": false,
+   "mainPerformance": false,
+   "meetDate": "2027-01-01",
+   "minutesToPost": 2,
+   "pools": [
+    "VOI",
+    "SIJ",
+    "KAK",
+    "SPA",
+    "S24",
+    "TRI",
+    "MML"
+   ],
+   "priority": 4,
+   "raceType": "TROT",
+   "trackAbbreviation": "GEL",
+   "trackName": "Gelsenkirchen",
+   "trackNumber": 78,
+   "vowedPayoutPools": []
+  },
+  {
+   "bonusPools": [],
+   "cancelled": false,
+   "cardId": 443860404,
+   "country": "AE",
+   "currentRaceNumber": 7,
+   "currentRaceStartTime": 1798818600000,
+   "firstRaceStart": 1798818600000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [],
+   "lunchRaces": false,
+   "mainPerformance": false,
+   "meetDate": "2027-01-01",
+   "minutesToPost": 0,
+   "pools": [
+    "VOI",
+    "SIJ",
+    "KAK",
+    "SPA",
+    "S24",
+    "TRI",
+    "MLT",
+    "MML"
+   ],
+   "priority": 5,
+   "raceType": "GALLOP",
+   "trackAbbreviation": "DUB",
+   "trackName": "Meydan",
+   "trackNumber": 77,
+   "vowedPayoutPools": []
+  },
+  {
+   "bonusPools": [],
+   "cancelled": false,
+   "cardId": 443859704,
+   "country": "US",
+   "currentRaceNumber": 1,
+   "currentRaceStartTime": 1798824000000,
+   "firstRaceStart": 1798824000000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [],
+   "lunchRaces": false,
+   "mainPerformance": false,
+   "meetDate": "2027-01-01",
+   "minutesToPost": 90,
+   "pools": [
+    "VOI",
+    "SIJ",
+    "EKS",
+    "T4"
+   ],
+   "priority": 6,
+   "raceType": "GALLOP",
+   "totoPools": [
+    "T4"
+   ],
+   "trackAbbreviation": "US",
+   "trackName": "USA",
+   "trackNumber": 58,
+   "vowedPayoutPools": []
+  },
+  {
+   "bonusPools": [
+    {
+     "amount": 5000000,
+     "description": "Quarté+ -bonus 50 000 €",
+     "firstRaceId": 3477807695,
+     "header": "Bonus 50 000 €",
+     "poolId": 228840947,
+     "poolType": "QRT",
+     "type": "bonus"
+    }
+   ],
+   "cancelled": false,
+   "cardId": 443860124,
+   "country": "FR",
+   "currentRaceNumber": 8,
+   "currentRaceStartTime": 1798801980000,
+   "firstRaceStart": 1798801980000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [
+    {
+     "amount": 0,
+     "description": "Jaossa jopa 1 500 000 €",
+     "firstRaceId": 3477807695,
+     "header": "",
+     "poolId": 228840366,
+     "poolType": "QNT",
+     "type": "jackpot"
+    }
+   ],
+   "lunchRaces": false,
+   "mainPerformance": false,
+   "meetDate": "2027-01-01",
+   "minutesToPost": -10,
+   "pools": [
+    "VOI",
+    "SIJ",
+    "KAK",
+    "SPA",
+    "QNT",
+    "S24",
+    "TRI",
+    "TCE",
+    "QRT",
+    "PI5",
+    "MLT",
+    "MML"
+   ],
+   "priority": 7,
+   "raceType": "TROT",
+   "trackAbbreviation": "VIN",
+   "trackName": "Vincennes (FR)",
+   "trackNumber": 79,
+   "vowedPayoutPools": []
+  },
+  {
+   "bonusPools": [],
+   "cancelled": false,
+   "cardId": 443859564,
+   "country": "FR",
+   "currentRaceNumber": 4,
+   "currentRaceStartTime": 1798801980000,
+   "firstRaceStart": 1798801980000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [],
+   "lastRaceOfficial": 1798809404815,
+   "lunchRaces": false,
+   "mainPerformance": false,
+   "meetDate": "2027-01-01",
+   "minutesToPost": -172,
+   "pools": [
+    "T4"
+   ],
+   "priority": 8,
+   "raceType": "TROT",
+   "totoPools": [
+    "T4"
+   ],
+   "trackAbbreviation": "VINT4",
+   "trackName": "Vincennes",
+   "trackNumber": 47,
+   "vowedPayoutPools": []
+  },
+  {
+   "bonusPools": [],
+   "cancelled": false,
+   "cardId": 443860411,
+   "country": "FR",
+   "currentRaceNumber": 8,
+   "currentRaceStartTime": 1798800900000,
+   "firstRaceStart": 1798800900000,
+   "fullHitPotPools": [],
+   "future": false,
+   "jackpotPools": [],
+   "lastRaceOfficial": 1798818234444,
+   "lunchRaces": false,
+   "mainPerformance": false,
+   "meetDate": "2027-01-01",
+   "minutesToPost": -41,
+   "pools": [
+    "VOI",
+    "SIJ",
+    "KAK",
+    "SPA",
+    "S24",
+    "TRI",
+    "MLT",
+    "MML"
+   ],
+   "priority": 9,
+   "raceType": "GALLOP",
+   "trackAbbreviation": "PAU",
+   "trackName": "Pau",
+   "trackNumber": 76,
+   "vowedPayoutPools": []
+  }
+ ],
+ "next": "/api/toto-info/v1/cards/date/2027-01-02",
+ "previous": "/api/toto-info/v1/cards/date/2026-12-31"
+}
